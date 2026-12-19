@@ -1,0 +1,37 @@
+2026-12-19|analysis|2
+https://www.akin.fund/pt.html#policies|AKIN · Riscos e governança
+https://agroderi.broker/pt|AgroDeri Markets
+[pt]
+risco-de-base-no-agro
+Risco de base no agro. Por que a referência sobe e o produtor recebe menos?
+O risco de base aparece quando o preço local e a referência usada para proteção se movem de maneiras diferentes. Um exemplo por saca mostra quanto pode ficar descoberto.
+
+## A diferença que importa
+Aqui definimos base como preço físico local menos preço de referência, ambos em reais por saca de 60 kg do mesmo produto e qualidade. A convenção de sinal pode mudar entre fontes. Confirme qual está em uso antes de interpretar um gráfico.
+Imagine que o comprador local ofereça R$ 120 por saca e a referência seja R$ 125. A base é de menos R$ 5. Um mês depois, a referência sobe para R$ 130, mas o comprador reduz a oferta para R$ 118.
+> Base inicial = R$ 120 − R$ 125 = −R$ 5 | Base final = R$ 118 − R$ 130 = −R$ 12
+A base piorou R$ 7 por saca. Em mil sacas, essa mudança equivale a R$ 7 mil de diferença em relação à evolução da referência. A queda do preço físico, isoladamente, foi de R$ 2 por saca.
+
+## De onde vem o descolamento?
+O frete até o porto pode subir, a colheita local pode concentrar entregas ou um comprador regional pode interromper compras. Cada fator muda quanto aquele comprador aceita pagar, mesmo com a referência em alta.
+
+## Como testar uma referência
+Alinhe datas, prazos de entrega, moeda, unidade e qualidade. Calcule a base por praça ao longo de várias safras. Compare períodos normais e semanas de estresse, registrando lacunas na coleta. Uma média anual pode esconder a pior semana de venda.
+O exemplo é hipotético e não inclui custos de negociação, margem ou liquidez. A simulação do Índice AKIN não serve para dimensionar uma proteção.
+[en]
+agricultural-basis-risk
+Agricultural basis risk. Why can a benchmark rise while local prices fall?
+Basis risk arises when the cash price and the reference used for hedging move differently. A worked example shows the gap for a grower selling by the bag.
+
+## Measuring the difference
+Here, basis means the local cash price minus the reference price, both in Brazilian reais per 60 kg bag of the same product and grade. Sign conventions vary across sources. Check which convention a chart uses.
+Suppose a local buyer offers BRL 120 per bag when the reference is BRL 125. Basis is negative BRL 5. A month later the reference rises to BRL 130, but the buyer cuts the offer to BRL 118.
+> Initial basis = BRL 120 − BRL 125 = −BRL 5 | Final basis = BRL 118 − BRL 130 = −BRL 12
+Basis weakened by BRL 7 per bag. Across 1,000 bags, that is a BRL 7,000 gap relative to the movement in the benchmark. The cash price alone fell BRL 2 per bag.
+
+## What drives the divergence?
+Freight to port may rise, the local harvest can concentrate deliveries or a regional buyer may pause purchases. Each affects the local bid even when the reference is rising.
+
+## Testing a reference
+Align dates, delivery terms, currency, unit and grade. Calculate basis by location over several harvests. Compare normal periods and stressed weeks, marking missing observations. Annual averages can hide the worst selling week.
+This hypothetical example excludes trading costs, margin and liquidity constraints. The AKIN Index demonstration should not be used to size a hedge.

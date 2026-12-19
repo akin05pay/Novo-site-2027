@@ -14,3 +14,7 @@ Inglês em index.html e português em pt.html. A raiz usa o país estimado pela 
 
 ## Publicação dos PDFs
 Os oito PDFs bilíngues em /policies/ são minutas sem assinatura e sem vigência. São distribuídos na Vercel separadamente do código público. Antes de cada publicação, incluir na raiz do pacote a pasta policies com os oito arquivos indicados nos links das páginas. Não substituir por originais assinados. A loja oficial possui um link alternativo no cartão AgroDeri Store.
+
+## AKIN Insights
+Para rascunhos locais, use editorial/drafts/ (ignorado pelo Git) e mantenha o conteúdo confidencial fora do projeto público. Apenas textos prontos para publicação entram em editorial/posts/. Use price.txt como modelo, nas duas línguas. Na primeira linha informe a data editorial ISO, a categoria (guide, analysis ou news) e a ordem de destaque dentro do dia. Use fontes HTTPS, nomes permanentes de página e referências verificáveis. Atualize textos sem trocar os nomes de página. Não programe datas futuras neste diretório.
+Execute python3.12 editorial/build.py na raiz. Revise as duas capas, páginas, fontes, traduções, RSS e sitemap. Para retirar uma publicação remova também os dois HTML correspondentes do pacote público. Publique somente os arquivos públicos, incluindo blog/, journal.css, journal.js, robots.txt, sitemap.xml e os PDFs conforme indicado acima. Não inclua editorial/ no pacote. Confira o domínio após o deploy.

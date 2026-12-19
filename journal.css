@@ -1,0 +1,37 @@
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:22px;margin:25px 0}
+.stories .story{display:flex;flex-direction:column;background:#fff;color:#191921;padding:26px;border-top:3px solid #7560a5;transition:background .18s}
+.stories .story[data-kind=news]{border-color:#a4562c}
+.stories .story[data-kind=analysis]{border-color:#196766}
+.stories .story:hover{background:#ede9f8}
+.stories .story[hidden]{display:none}
+.stories .story h3{font:500 26px/1.13 Arial;letter-spacing:-.045em;margin:20px 0 0}
+.stories .story p{font:16px/1.55 Arial;color:#515667;margin:15px 0 25px}
+.stories .story b{margin-top:auto;font-size:14px;color:#53407e}
+.journal{margin:0;background:#f5f4f7;color:#171924;font:17px/1.55 Arial}
+.journal *{box-sizing:border-box}
+.journal a{color:#504174;text-underline-offset:4px}
+.journal nav,.journal footer{display:flex;align-items:center;gap:clamp(12px,2vw,32px);background:#15151e;padding:16px 6%;color:#eee;font-size:14px}
+.journal nav a,.journal footer a{color:white;text-decoration:none}
+.journal nav a:first-child{width:96px;height:40px;overflow:hidden;margin-right:auto}
+.journal nav img{width:150px;margin:-90px 0 0 -26px;filter:grayscale(1) contrast(2.1) invert(1);mix-blend-mode:screen}
+.journal main{width:min(88%,1220px);margin:48px auto 90px}
+.journal small{font:12px monospace;letter-spacing:1.4px;text-transform:uppercase}
+.journal .cover{background:linear-gradient(90deg,#101123f2,#221b38a3 64%,#13132444),url(/campo.jpg) center 63%/cover;color:white;padding:clamp(28px,6vw,92px)}
+.journal .cover h1{font:italic clamp(46px,8vw,105px)/1 Georgia;letter-spacing:-.055em;margin:16px 0}
+.journal .cover p{max-width:520px;font-size:19px}
+.journal .filters{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:36px 0}
+.journal input,.journal select,.journal button{font:inherit;border:1px solid #c3bfd0;border-radius:4px;background:white;padding:12px;max-width:100%;color:#222032}
+.journal input{flex:1;min-width:min(230px,100%)}
+.journal button,.journal select{cursor:pointer}
+.journal article{max-width:740px;margin:0 auto 72px;font:19px/1.7 Georgia}
+.journal article h1,.journal h2{font:500 clamp(37px,4.8vw,63px)/1.05 Arial;letter-spacing:-.055em;margin:22px 0}
+.journal h2{font-size:32px;margin-top:44px}
+.journal .byline,.journal article a{font:15px Arial;margin:44px 14px 0 0}
+.journal .lead{color:#565167;font:italic 24px/1.5 Georgia}
+.journal figure{margin:28px 0;background:#1b1b2e;color:#d9cbff;padding:24px;font:clamp(14px,2vw,20px)/1.9 monospace}
+.journal article aside{border-top:1px solid #ccc;margin:44px 0 24px}
+.journal article aside a{display:inline-block;margin:5px 14px 5px 0}
+.journal #consent{position:fixed;bottom:16px;right:3%;padding:18px;background:white;box-shadow:0 6px 35px #10122340;width:min(420px,94%);font:14px/1.5 Arial;max-height:60vh;overflow:auto}
+.journal [data-close]{float:right;padding:0 7px}
+@media(max-width:440px){.journal nav,.journal footer{font-size:12px;gap:8px;padding-inline:4%}.journal nav a:first-child{width:74px}.journal nav img{width:118px;margin:-69px 0 0 -21px}.journal main{margin-top:24px}.journal button{padding:8px}}
+.journal a.story{text-decoration:none}.journal .story:hover b{text-decoration:underline}.journal a.story:focus-visible{outline:3px solid #644799}

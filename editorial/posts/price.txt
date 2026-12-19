@@ -1,0 +1,37 @@
+2026-12-19|guide|3
+https://agroderi.broker/pt|AgroDeri Markets
+https://www.akin.fund/pt.html#dados|AKIN · Metodologia proposta
+[pt]
+preco-por-quilo
+Como comparar preços agrícolas por quilo quando a caixa varia de peso
+Duas caixas de tomate com o mesmo preço podem ter custos por quilo bem diferentes. O primeiro passo é descobrir o que foi pesado.
+
+## A caixa de R$ 220
+Imagine uma oferta de R$ 220 por caixa, com peso líquido declarado entre 20 e 22 kg. Com 20 kg, você paga R$ 11 por quilo. Com 22 kg, paga R$ 10. Sem uma pesagem mais precisa, a informação correta é uma faixa de R$ 10 a R$ 11 por quilo.
+> R$ 220 ÷ 20 kg = R$ 11/kg | R$ 220 ÷ 22 kg = R$ 10/kg
+Agora compare com um segundo fornecedor que cobra R$ 10,50 por quilo. A primeira oferta fica mais barata se a caixa tiver mais de 20,95 kg, aproximadamente. Uma balança pode mudar a decisão de compra.
+
+## O que entra no custo entregue?
+Some frete e demais despesas atribuíveis ao lote ao valor de compra e divida pelo peso líquido aproveitável. Se o transporte custar R$ 12 por caixa, o custo de 20 kg passa a R$ 11,60 por quilo. Só compare esse resultado com outra oferta que inclua transporte até o mesmo destino.
+Confira ainda a variedade, a classificação, a data da coleta, as condições de pagamento e a diferença entre atacado e varejo. Duas ofertas na mesma unidade podem representar produtos diferentes.
+
+## Como registrar uma cotação
+Guarde a unidade original, a praça, a fonte e o horário da coleta. Identifique se o preço veio de uma oferta, de um boletim ou de um negócio fechado. Se o peso exato for desconhecido, mantenha o preço por caixa e sinalize a incerteza.
+Os números acima são exemplos didáticos. No terminal AgroDeri Markets, consulte a unidade e a data de cada observação antes de comparar praças.
+[en]
+comparing-agricultural-prices-per-kilo
+How to compare produce prices when crate weights vary
+Two tomato crates sold for the same price can have very different costs per kilogram. Start by finding out what was weighed.
+
+## The BRL 220 crate
+Consider an offer of BRL 220 per crate with a declared net weight between 20 and 22 kg. At 20 kg you pay BRL 11 per kilogram. At 22 kg you pay BRL 10. Without a more precise measurement, the defensible figure is a range of BRL 10 to 11 per kilogram.
+> BRL 220 ÷ 20 kg = BRL 11/kg | BRL 220 ÷ 22 kg = BRL 10/kg
+A second supplier quotes BRL 10.50 per kilogram. The first offer becomes cheaper above a crate weight of approximately 20.95 kg. A scale could change the purchase decision.
+
+## What goes into delivered cost?
+Add freight and other attributable expenses to the purchase price and divide by usable net weight. At BRL 12 freight per crate, 20 kg costs BRL 11.60 per kilogram delivered. Compare that result with another offer that includes shipping to the same destination.
+Check variety, grade, collection date, payment terms and whether the quotation is wholesale or retail. Identical units can cover different products.
+
+## Recording a quote
+Keep the original unit, market, source and collection time. Distinguish an offer from a published bulletin or a completed trade. Where exact weight is unknown, keep the price per crate and flag the uncertainty.
+All figures are illustrative. In AgroDeri Markets, check the unit and observation date before comparing locations.
