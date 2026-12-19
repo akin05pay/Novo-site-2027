@@ -11,3 +11,6 @@ Segundo a administração, a AKIN deixou de atuar como prestadora de serviços d
 
 ## akin.fund
 Inglês em index.html e português em pt.html. A raiz usa o país estimado pela Vercel e respeita akin_lang. /en.html força a versão inglesa. A seção de governança contém resumos públicos. Vercel Web Analytics carrega após escolha afirmativa em akin_metrics. Preferências expiram em 180 dias.
+
+## Publicação dos PDFs
+Os oito PDFs bilíngues em /policies/ são minutas sem assinatura e sem vigência. São distribuídos na Vercel separadamente do código público. Antes de cada publicação, incluir na raiz do pacote a pasta policies com os oito arquivos indicados nos links das páginas. Não substituir por originais assinados. A loja oficial possui um link alternativo no cartão AgroDeri Store.
