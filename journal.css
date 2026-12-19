@@ -35,3 +35,20 @@
 .journal [data-close]{float:right;padding:0 7px}
 @media(max-width:440px){.journal nav,.journal footer{font-size:12px;gap:8px;padding-inline:4%}.journal nav a:first-child{width:74px}.journal nav img{width:118px;margin:-69px 0 0 -21px}.journal main{margin-top:24px}.journal button{padding:8px}}
 .journal a.story{text-decoration:none}.journal .story:hover b{text-decoration:underline}.journal a.story:focus-visible{outline:3px solid #644799}
+
+#history{margin:55px 0 30px;padding-top:40px;border-top:1px solid #c8c4d0}
+#history h3{font-size:clamp(30px,3.3vw,47px);margin:14px 0 30px}
+.milestones{display:grid;grid-template-columns:30% 1fr;gap:5%;margin-bottom:46px}
+.angels{font-size:20px;letter-spacing:-.04em}
+.angels strong{display:block;font:italic clamp(88px,10vw,145px)/1 Georgia;color:#524371;letter-spacing:-.085em}
+#history ol,#history ul{list-style:none;padding:0;margin:0}
+#history li{border-top:1px solid #ccc8d4;padding:18px 0;line-height:1.55}
+#history ol li{display:grid;grid-template-columns:18% 1fr}
+#history time{font:16px/1.55 monospace;color:#584675}
+#history p{margin:6px 0 0;max-width:710px}
+#history ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px;margin-bottom:15px}
+#history ul li{font-size:15px;color:#4e5060}
+#history strong:not(.angels strong){color:#181a26}
+#history summary{font-size:17px}
+.sources{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;color:#524371;font-size:14px}
+@media(max-width:760px){.milestones{display:block}.angels{display:flex;align-items:center;gap:22px;margin:18px 0}#history ol li{grid-template-columns:57px 1fr}#history ul{gap:0}}
