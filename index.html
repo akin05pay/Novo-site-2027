@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Akin — Índice AKIN e inteligência de mercado</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AKIN — Agricultural price indices and market intelligence</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px Arial,sans-serif;color:#101c29;background:#f6f7f8}header,footer{background:#08131f;color:white;position:relative;overflow:hidden}section,nav,article{width:min(87%,1280px);margin:auto;position:relative}nav,.row,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:22px}nav{height:84px;border-bottom:1px solid #ffffff24}.brand{font-size:29px;font-weight:700;letter-spacing:-1.6px;gap:8px}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer}nav a,button,.btn{font-size:14px}a:hover,summary:hover{color:#ff783a}.btn,button{display:inline-block;padding:15px 20px;border-radius:5px;background:none;border:1px solid #8291a055}.primary,button.active{background:#9484da;color:#08131f;border-color:transparent}.primary:hover,button:hover{background:#ffa572;color:#08131f}.hero{padding:105px 0 115px}.tag,small{font:12px monospace;letter-spacing:1.6px;text-transform:uppercase}.tag{color:#ff803e}.tag:before{content:"";display:inline-block;width:32px;border-top:2px solid;vertical-align:middle;margin-right:12px}h1,h2,h3{font-weight:500;letter-spacing:-.055em;margin:22px 0}h1{font-size:clamp(48px,5.45vw,86px);line-height:1.03}h1 span{color:#ff7836}p{line-height:1.6;color:#526172;max-width:620px}.hero p{max-width:495px;color:#bcc9d6;font-size:18px;margin-bottom:34px}.hero a+a{margin-left:12px}canvas{position:absolute;right:0;top:90px;width:64%;height:calc(100% - 90px);mask-image:linear-gradient(90deg,transparent,#000 40%)}section,footer article{padding:74px 0;border-bottom:1px solid #ced6de}h2{font-size:clamp(36px,4vw,62px)}h3{font-size:28px}small{color:#99501f}section .row{flex-wrap:wrap}.panel{background:white;border:1px solid #d9dfe6;border-radius:10px;padding:26px;margin:20px 0}button{padding:10px 15px}#chart{width:100%;height:auto;display:block;margin-top:16px}details{border-top:1px solid #cdd5df;padding:22px 0}summary{cursor:pointer;font-size:21px;letter-spacing:-.03em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:28px}.grid>*{border-top:2px solid #fc722b;padding-top:15px}footer p{color:#b4c4d5}footer article{border:0}#menu{display:none}
 @media(max-width:920px){#menu{display:block}.links{display:none}.links.open{display:grid;position:absolute;top:80px;background:#101e2e;padding:25px;width:100%;z-index:2}nav{z-index:3}nav>.btn{display:none}.hero{padding:60px 0 180px}canvas{top:auto;bottom:0;width:100%;height:250px;mask-image:linear-gradient(transparent,black 45%)}.hero a{padding:14px 11px;font-size:13px}.hero a+a{margin:8px 0 0 3px}section{padding:45px 0}.panel{padding:14px}.row{gap:12px}h1{font-size:clamp(38px,8vw,60px)}}
@@ -29,42 +29,71 @@ header{background:#111217;isolation:isolate}header:after{content:"";position:abs
 body{background:#f4f3f6;color:#181a1e}.primary,button.active,.chosen{background:#d4c6ff;color:#17151e}h1 em,.tag,#snapshot b{color:#ded2ff}small,summary:after{color:#605080}#mercados{background:#f2ece0;width:100%;padding-inline:max(6.5%,(100% - 1280px)/2)}#mercados .grid a{background:#151a1c;border-color:#a04d27}.grid svg{stroke:#d88b66}.grid>*{border-color:#afa0cf}
 .tabs{display:flex;gap:5px;flex-wrap:wrap}.thesis{margin:22px 0 42px;background:linear-gradient(115deg,#181a1e,#302c41);color:white;padding:4vw;display:grid;grid-template-columns:1fr 1fr;gap:6%}.thesis p{color:#e3e0ec}.thesis small{color:#c9bcfb}#news a{display:block;padding:26px 0;border-top:1px solid #c1bdcc;line-height:1.7}#news small{display:inline-block;width:275px}.mobile{display:none}
 @media(max-width:920px){.mobile{display:block}.thesis{display:block;padding:26px}header:before{background:#11121ca6}.tabs button{font-size:12px;padding:10px}#news small{display:block}}
-</style><meta name="robots" content="noindex">
-<header id="inicio"><nav><a href="#inicio" class="brand"><img src="akin.jpg" alt="Akin"></a><div class="links"><a href="#akin">Índice AKIN</a><a href="#dados">Metodologia</a><a href="#mercados">Ecossistema</a><a href="#capital">Gestão</a><a href="#imprensa">Imprensa</a><a class="mobile" href="#teses">Investidores</a></div><a class="btn" href="#teses">Investidores ↗</a><button id="menu" aria-expanded="false">Menu ☰</button></nav>
-<article class="hero"><div class="tag">Índice AKIN　/　Mercado agrícola</div><h1>Mercados além<br><em>da bolsa.</em></h1><p>O Índice AKIN está em desenvolvimento para acompanhar preços agrícolas em mercados sem contratos padronizados em bolsa.</p><a class="btn primary" href="#akin">Explorar o índice ↓</a><a class="btn" href="#dados">Ver metodologia</a><div id="snapshot"><div class="row"><small>AKIN　/　Simulação anual</small><small>365 dias</small></div><svg viewBox="0 0 460 116" preserveAspectRatio="none"></svg><div class="row"><div><strong></strong> pts</div><b></b></div></div></article><article id="strip"></article></header>
-<section id="akin"><small>01 / Laboratório de dados</small><div class="row"><h2>Índice AKIN</h2><small>Simulação · Dados fictícios</small></div>
-<div class="panel"><div class="row"><div><strong id="value"></strong> <span id="change"></span></div><div id="ranges"><button>1M</button> <button>3M</button> <button>6M</button> <button>1A</button></div></div>
-<svg id="chart" role="img" aria-label="Evolução simulada em pontos"></svg><div id="readout">Selecione um ponto para consultar a série</div><div class="row"><span>Base inicial de 100 pontos · Ano fictício</span><button id="download">Baixar simulação ↓</button></div></div>
-<p>O gráfico demonstra como explorar uma série. Os valores não representam cotações, desempenho real ou uma referência disponível para contratos.</p></section>
-<section id="dados"><div><small>02 / Metodologia proposta</small><h2>Da cotação ao índice</h2><p>Uma caixa de tomate em Salvador e um quilo de tomate em Fortaleza podem representar qualidades e condições comerciais distintas. Como decidir quais observações podem ser comparadas?</p>
-</div><div><details open><summary>01　Identificar a origem</summary><p>Registrar fonte, praça, data, qualidade, embalagem e modalidade comercial. Manter ofertas, negócios fechados e referências de boletins em séries separadas.</p></details>
-<details><summary>02　Normalizar as unidades</summary><p>Converter para uma unidade comum apenas quando o peso estiver documentado. Uma caixa de 20 a 22 kg sem peso confirmado deve permanecer identificada por caixa.</p></details>
-<details><summary>03　Validar e calcular</summary><p>Antes de publicar uma série, definir critérios de elegibilidade, amostra mínima, tratamento de extremos, pesos e regras para dias sem preço. A fórmula e os testes ainda precisam de validação.</p></details>
-<details><summary>04　Publicar e supervisionar</summary><p>Documentar calendário, versões, correções e conflitos de interesse. A proposta prevê revisão independente do cálculo e separação entre as equipes de índices e gestão.</p></details></div></section>
-<section id="mercados"><small>03 / Ecossistema</small><h2>AgroDerí <a href="https://www.instagram.com/agroderiv/"><img width="74" src="agroderi.jpg" alt="Instagram AgroDerí"></a></h2><div class="grid">
-<a href="https://agroderi.app"><svg viewBox="0 0 46 46"><path d="M7 8H37V36H7Z M7 16H37 M25 22H40V30H25Z"/></svg><h3>AgroDerí App ↗</h3><p>Crédito para insumos, proteção de preço e venda da safra para o produtor rural.</p></a>
-<a href="https://agroderi.broker"><svg viewBox="0 0 46 46"><path d="M4 37H41 M8 32V19 M17 32V10 M26 32V17 M35 32V5"/></svg><h3>AgroDerí Markets ↗</h3><p>Terminal de preços físicos por praça, séries históricas e ferramentas de comparação. Inclui negociações demonstrativas.</p></a>
-<a href="https://agroderi-marketplace.vercel.app/"><svg viewBox="0 0 46 46"><path d="M5 14L22 5L39 14V33L22 42L5 33Z M5 14L22 23L39 14 M22 23V42"/></svg><h3>Marketplace ↗</h3><p>Ambiente de demonstração para explorar ofertas, frete e impostos no comércio de commodities.</p></a></div></section>
-<section id="teses"><small>04 / Investidores</small><h2>Onde o capital pode atuar</h2>
-<div class="tabs"><button class="chosen">Infraestrutura</button><button>Crédito agrícola</button><button>Proteção de preço</button></div>
+nav{gap:12px}.links{gap:18px}#lang{color:white;border:1px solid #ffffff60;background:#181a1e;padding:9px;border-radius:5px}#policies a{display:flex;justify-content:space-between;padding:20px 0;border-bottom:1px solid #c9c6ce}#policies a span{font:12px monospace;color:#5b407b}#privacy{margin-top:40px}#consent{position:fixed;z-index:10;bottom:15px;right:3%;max-width:min(94%,450px);padding:22px;background:#faf9fc;color:#171524;box-shadow:0 6px 35px #10122340;border:1px solid #ccc5d8;border-radius:8px}#consent p{font-size:14px;margin:6px 0 12px}#consent button{border:1px solid #847796;margin:3px 0}#consent a{text-decoration:underline}#consent [data-close]{float:right;border:none;padding:0 4px}footer button{margin-top:22px}#privacy p{max-width:795px}#policies{scroll-margin-top:20px}#chart{touch-action:pan-y}#consent[hidden]{display:none}body:has(#consent:not([hidden])){padding-bottom:250px}
+@media(min-width:921px) and (max-width:1120px){nav>.btn{display:none}.mobile{display:inline}.links{gap:10px}nav a{font-size:12px}}
+@media(max-width:920px){#lang{margin-left:auto}#consent{padding:15px}.hero a+a{margin-left:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header id="inicio"><nav><a href="#inicio" class="brand"><img src="akin.jpg" alt="Akin"></a><div class="links"><a href="#akin">AKIN Index</a><a href="#dados">Methodology</a><a href="#mercados">Ecosystem</a><a href="#capital">Strategies</a><a href="#imprensa">Press</a><a class="mobile" href="#teses">Investors</a><a href="#policies">Policies</a></div><a class="btn" href="#teses">Investors ↗</a><select id="lang" aria-label="Language"><option value="en">EN</option><option value="pt" >PT</option></select><button id="menu" aria-expanded="false">Menu ☰</button></nav>
+<article class="hero"><div class="tag">AKIN Index　/　Agricultural markets</div><h1>Markets beyond<br><em>the exchange.</em></h1><p>AKIN is developing a price index for agricultural products that lack standardised exchange-traded contracts.</p><a class="btn primary" href="#akin">Explore the index ↓</a><a class="btn" href="#dados">Methodology</a><div id="snapshot"><div class="row"><small>AKIN　/　Annual simulation</small><small>365 days</small></div><svg viewBox="0 0 460 116" preserveAspectRatio="none"></svg><div class="row"><div><strong></strong> pts</div><b></b></div></div></article><article id="strip"></article></header>
+<section id="akin"><small>01 / Data lab</small><div class="row"><h2>AKIN Index</h2><small>Simulation · Fictional data</small></div>
+<div class="panel"><div class="row"><div><strong id="value"></strong> <span id="change"></span></div><div id="ranges"><button>1M</button> <button>3M</button> <button>6M</button> <button>1Y</button></div></div>
+<svg id="chart" role="img" aria-label="Simulated index in points"></svg><div id="readout">Select a point to inspect the series</div><div class="row"><span>Starting value of 100 points · Fictional year</span><button id="download">Download simulation ↓</button></div></div>
+<p>This chart demonstrates how to explore a price series. The figures are fictional and cannot be used for contract settlement or as a performance record.</p></section>
+<section id="dados"><div><small>02 / Proposed methodology</small><h2>From quote to index</h2><p>A crate of tomatoes in Salvador and a kilogram in Fortaleza may differ in quality and terms of sale. Which observations can we compare?</p>
+</div><div><details open><summary>01　Identify the source</summary><p>Record the source, location, date, grade, packaging and terms. Separate offers, completed trades and published market reports.</p></details>
+<details><summary>02　Standardise units</summary><p>Convert units only when the weight is documented. A crate labelled 20 to 22 kg stays priced per crate until its actual weight is known.</p></details>
+<details><summary>03　Validate and calculate</summary><p>Define eligibility, minimum sample size, outlier treatment, weights and rules for days without quotes before publication. The formula and tests still require validation.</p></details>
+<details><summary>04　Publish and oversee</summary><p>Document publication schedules, versions, corrections and conflicts. The proposal calls for independent calculation review and separate index and investment teams.</p></details></div></section>
+<section id="mercados"><small>03 / Ecosystem</small><h2>AgroDerí <a href="https://www.instagram.com/agroderiv/"><img width="74" src="agroderi.jpg" alt="Instagram AgroDerí"></a></h2><div class="grid">
+<a href="https://agroderi.app"><svg viewBox="0 0 46 46"><path d="M7 8H37V36H7Z M7 16H37 M25 22H40V30H25Z"/></svg><h3>AgroDerí App ↗</h3><p>Input financing, price protection and crop sales for producers.</p></a>
+<a href="https://agroderi.broker"><svg viewBox="0 0 46 46"><path d="M4 37H41 M8 32V19 M17 32V10 M26 32V17 M35 32V5"/></svg><h3>AgroDerí Markets ↗</h3><p>Local physical prices, historical series and comparison tools. Includes simulated trading.</p></a>
+<a href="https://agroderi-marketplace.vercel.app/"><svg viewBox="0 0 46 46"><path d="M5 14L22 5L39 14V33L22 42L5 33Z M5 14L22 23L39 14 M22 23V42"/></svg><h3>Marketplace ↗</h3><p>A demonstration environment for exploring offers, freight and commodity taxes.</p></a></div></section>
+<section id="teses"><small>04 / Investors</small><h2>Where capital could play a role</h2>
+<div class="tabs"><button class="chosen">Infrastructure</button><button>Agricultural credit</button><button>Price protection</button></div>
 <div class="thesis" aria-live="polite"></div>
-<h3>Histórico de captação</h3><p>Em 2022, a Akin recebeu investimento pelo programa Semente Preta do Nubank. Em julho de 2026, anunciou uma meta de R$ 10 milhões para expandir a AgroDeri. O anúncio não confirma o fechamento da rodada.</p>
-<a href="#imprensa">Consultar cobertura da imprensa ↓</a>
-<h3>Prioridades propostas para 2027</h3><p>Antes de uma nova rodada, a proposta é testar a cobertura por praça, documentar a metodologia e validar a demanda por dados com gestoras. Valores e condições de uma próxima captação permanecem em aberto.</p></section>
-<section id="capital"><small>05 / Áreas em estudo</small><h2>Gestão de investimentos</h2><div class="grid"><div><h3>Asset Management</h3><p>Estratégias em estudo para mandatos institucionais com exposição a commodities, crédito agrícola e ativos reais.</p></div><div><h3>Wealth Management</h3><p>Planejamento patrimonial para famílias empresárias do agro, com foco em liquidez sazonal, concentração de patrimônio e risco cambial.</p></div></div><p>Essas áreas são propostas conceituais. Não há oferta de fundos ou serviços de gestão nesta página.</p></section>
-<section id="imprensa"><small>06 / Imprensa</small><h2>Akin na mídia</h2><div id="news">
-<a href="https://www.cnnbrasil.com.br/agro/akin-s-a-capta-r10-milhoes-para-digitalizar-agronegocio/">CNN Brasil · 13/07/2026　 Akin anuncia meta de R$ 10 milhões para expandir a AgroDeri ↗</a>
-<a href="https://www.agrolink.com.br/noticias/inovacao-brasileira-conecta-o-campo-ao-mercado-financeiro_507793.html">Agrolink · 06/11/2025　 AgroDeri e AgrInvest aproximam produção agrícola e mercado financeiro ↗</a></div></section><footer id="institucional"><article><div class="tag">Área institucional</div><h2>Avaliação do Índice AKIN</h2><p>Para avaliar o uso do índice em uma carteira, consulte a proposta metodológica e examine o formato da série de exemplo. A metodologia final, a cobertura e as condições de licenciamento ainda dependem de confirmação.</p><a class="btn primary" href="#dados">Consultar proposta ↑</a>　<a href="#inicio">Voltar ao topo ↑</a>　<a href="https://www.instagram.com/akin.tec/">@akin.tec ↗</a></article></footer>
+<h3>Funding history</h3><p>In 2022, AKIN received investment through Nubank’s Semente Preta programme. In July 2026, AKIN announced a BRL 10 million fundraising target to expand AgroDeri. The announcement does not confirm a completed round.</p>
+<a href="#imprensa">Read the press coverage ↓</a>
+<h3>Proposed priorities for 2027</h3><p>Before a new round, test regional coverage, document the methodology and validate demand with asset managers. The size and terms of any future round remain open.</p></section>
+<section id="capital"><small>05 / Under consideration</small><h2>Investment management</h2><div class="grid"><div><h3>Asset Management</h3><p>Proposed institutional strategies covering commodities, agricultural credit and real assets.</p></div><div><h3>Wealth Management</h3><p>A proposed planning service for agricultural families focused on seasonal liquidity, asset concentration and currency risk.</p></div></div><p>These concepts are under review. This page offers no funds or investment management services.</p></section>
+<section id="imprensa"><small>06 / Press</small><h2>AKIN in the news</h2><div id="news">
+<a href="https://www.cnnbrasil.com.br/agro/akin-s-a-capta-r10-milhoes-para-digitalizar-agronegocio/">CNN Brasil · 13 July 2026　 AKIN announces a BRL 10 million target to expand AgroDeri ↗</a>
+<a href="https://www.agrolink.com.br/noticias/inovacao-brasileira-conecta-o-campo-ao-mercado-financeiro_507793.html">Agrolink · 6 November 2025　 AgroDeri and AgrInvest connect agriculture and capital markets ↗</a></div></section><section id="policies"><small>07 / Governance</small><h2>Policies and disclosures</h2><p>AKIN S.A. does not operate as a virtual asset service provider. These public summaries outline topics under review. They do not replace approved policies.</p>
+<details><summary>Client identification and financial crime prevention</summary><p>Public market information is available without an account. Contractual relationships may require identity checks appropriate to the service and applicable law.</p></details>
+<details><summary>Business partner checks</summary><p>Partner reviews consider corporate ownership, authority to sign, rights to distribute data and the quality of market sources.</p></details>
+<details><summary>Conduct and independence</summary><p>Proposed governance separates commercial decisions from price validation and requires potential conflicts of interest to be addressed.</p></details>
+<details><summary>Risk notice</summary><p>The simulated index cannot be used for contract settlement or investment decisions. A regional price can diverge from a benchmark because of freight, grade and liquidity. This site does not offer securities, investment advice or portfolio management.</p></details><details id="privacy"><summary>Privacy and cookies</summary><p>AKIN S.A. uses Vercel to serve this site and Supabase to load public news. These providers may process IP addresses, browser information and request logs for delivery and security, including outside Brazil. External sites have their own privacy practices.</p><p>Vercel estimates the country from the connection to select Portuguese in Portuguese-speaking countries, otherwise English. We do not request GPS. Choosing a language saves the akin_lang cookie. The akin_metrics cookie remembers your analytics choice. Both are first-party preferences stored for up to 180 days. You can clear them in your browser.</p><p>Only with your permission, Vercel Web Analytics measures visits, page paths, referring sites, approximate country, device and browser. We strip query strings and fragments from page addresses before reporting. No advertising pixels or session replay. You can withdraw consent below for future visits. Previously aggregated reports are not reversed.</p><p>For access, correction, deletion, retention details or other privacy requests, contact AKIN S.A. at <a style="display:inline" href="mailto:compliance@akintec.com">compliance@akintec.com</a>.</p><button data-settings>Cookie settings</button></details></section><footer id="institucional"><article><div class="tag">Institutional research</div><h2>Evaluating the AKIN Index</h2><p>Review the proposed methodology and sample data format before assessing potential portfolio applications. The final methodology, coverage and licensing terms remain subject to confirmation.</p><a class="btn primary" href="#dados">Review the proposal ↑</a>　<a href="#inicio">Back to top ↑</a>　<a href="https://www.instagram.com/akin.tec/">@akin.tec ↗</a><br><button data-settings>Cookie settings</button>　<a href="#privacy" data-privacy>Privacy</a><p>AKIN S.A. · CNPJ 34.385.695/0001-99</p></article></footer>
+<aside hidden id="consent" aria-label="Cookie settings"><button data-close aria-label="Close">×</button><strong>Cookie settings</strong><p>We use cookies to remember your choices. May we also measure visits and device types to improve the site? <a href="#privacy" data-privacy>Learn more</a></p><button data-m="no">Reject analytics</button> <button data-m="yes">Allow analytics</button></aside>
 <script>
 const $=s=>document.querySelector(s)
 $('#menu').onclick=e=>e.target.setAttribute('aria-expanded',$('.links').classList.toggle('open'))
 $('.links').onclick=()=>$('#menu').click()
+const pref=k=>document.cookie.split('; ').find(x=>x.startsWith('akin_'+k+'='))?.split('=')[1]
+const save=(k,v)=>{document.cookie='akin_'+k+'='+v+'; Path=/; Max-Age=15552000; SameSite=Lax; Secure'}
+$('#lang').onchange=e=>{save('lang',e.target.value);location.assign('/'+e.target.value+'.html'+location.hash)}
+const bar=$('#consent')
+bar.hidden=!['yes','no'].includes(pref('metrics'))?false:true
+document.querySelectorAll('[data-settings]').forEach(b=>b.onclick=()=>{bar.hidden=false;bar.querySelector('[data-m="no"]').focus()})
+document.querySelectorAll('[data-privacy]').forEach(b=>b.onclick=()=>{bar.hidden=true;$('#privacy').open=true})
+$('[data-close]').onclick=()=>bar.hidden=true
+function analytics(){
+ if(pref('metrics')!=='yes'||$('#metrics'))return
+ window.va=window.va||function(...args){(window.vaq=window.vaq||[]).push(args)}
+ window.va('beforeSend',event=>{if(pref('metrics')!=='yes')return null;const u=new URL(event.url,location.href);event.url=u.origin+u.pathname;return event})
+ const el=document.createElement('script');el.id='metrics';el.src='/_vercel/insights/script.js';document.head.append(el)
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
+ const v=b.dataset.m;save('metrics',v);bar.hidden=true
+ if(v==='yes')analytics();else if($('#metrics'))location.reload()
+})
+analytics()
+if(location.hash==='#privacy')$('#privacy').open=true
 let seed=55,v=100
 const series=Array.from({length:365},(_,i)=>i?v+=.065+((seed=seed*16807%2147483647)/2147483647-.5)*1.65:v)
 let n=365
 function plot(){
  const a=series.slice(-n),lo=Math.floor(Math.min(...a))-1,hi=Math.ceil(Math.max(...a))+1,w=$('#chart').clientWidth,h=w<550?205:285
- const f=x=>x.toFixed(2).replace('.',',')
+ const f=x=>x.toFixed(2)
  $('#value').textContent=f(a.at(-1))+' pts'
  $('#change').textContent=' ('+f((a.at(-1)/a[0]-1)*100)+'%)'
  $('#chart').setAttribute('viewBox','0 0 '+w+' '+h)
@@ -74,35 +103,36 @@ function plot(){
  s+='<path stroke="#dde3e9" d="M0 '+y+'h'+(w-42)+'"/><text x="'+(w-38)+'" y="'+(y+4)+'">'+(hi-(hi-lo)*i/4).toFixed(1)+'</text>'
  }
  let path='M'+a.map((p,i)=>i*(w-44)/(n-1)+','+(15+(hi-p)/(hi-lo)*(h-50))).join(' L')
- $('#chart').innerHTML='<g fill="#526172" font-family="monospace" font-size="11">'+s+'<text y="'+(h-10)+'">Dia '+(366-n)+'</text><text x="'+(w-89)+'" y="'+(h-10)+'">Dia 365</text></g><path fill="url(#g)" d="'+path+' V'+(h-34)+' H0Z"/><path stroke="#66509d" stroke-width="2" fill="none" d="'+path+'"/>'
+ $('#chart').innerHTML='<g fill="#526172" font-family="monospace" font-size="11">'+s+'<text y="'+(h-10)+'">Day '+(366-n)+'</text><text x="'+(w-89)+'" y="'+(h-10)+'">Day 365</text></g><path fill="url(#g)" d="'+path+' V'+(h-34)+' H0Z"/><path stroke="#66509d" stroke-width="2" fill="none" d="'+path+'"/>'
 }
 document.querySelectorAll('#ranges button').forEach((b,i)=>{b.onclick=()=>{n=[30,90,180,365][i];$('#ranges .active')?.classList.remove('active');b.classList.add('active');plot()}})
 $('#ranges button:last-child').click()
-$('#download').onclick=()=>{let a=document.createElement('a');a.download='AKIN-simulacao.csv';a.href='data:text/csv;charset=utf-8,'+encodeURIComponent('dia;pontos_ficticios\n'+series.slice(-n).map((p,i)=>(366-n+i)+';'+p.toFixed(2).replace('.',',')).join('\n'));a.click()}
+$('#download').onclick=()=>{let a=document.createElement('a');a.download='AKIN-simulation.csv';a.href='data:text/csv;charset=utf-8,'+encodeURIComponent('day;fictional_points\n'+series.slice(-n).map((p,i)=>(366-n+i)+';'+p.toFixed(2)).join('\n'));a.click()}
 
-const fmt=x=>x.toFixed(2).replace('.',',')
+const fmt=x=>x.toFixed(2)
 const last=series.at(-1),min=Math.min(...series),max=Math.max(...series)
 $('#snapshot strong').textContent=fmt(last)
 $('#snapshot b').textContent=(last>=100?'+':'')+fmt(last-100)+'% ↗'
 const y=p=>106-95*(p-min)/(max-min)
 $('#snapshot svg').innerHTML='<path d="M0 10H460M0 58H460M0 106H460" stroke="#ffffff55" stroke-dasharray="3 5"/><path fill="none" stroke="#d7c2ff" stroke-width="2" d="M'+series.map((p,i)=>i*450/364+','+y(p)).join(' L')+'"/><circle cx="450" cy="'+y(last)+'" r="5" fill="white" stroke="#c1bdcc" stroke-width="3"/>'
-$('#strip').innerHTML=['Base simulada','Mínima anual','Máxima anual','Variação em 30 dias'].map((t,i)=>'<div><small>'+t+'</small><span>'+[100,min,max,(last/series.at(-30)-1)*100].map(fmt)[i]+(i===3?'%':' pts')+'</span></div>').join('')
+$('#strip').innerHTML=['Simulated base','Annual low','Annual high','30-day change'].map((t,i)=>'<div><small>'+t+'</small><span>'+[100,min,max,(last/series.at(-30)-1)*100].map(fmt)[i]+(i===3?'%':' pts')+'</span></div>').join('')
 $('#chart').onpointermove=$('#chart').onclick=e=>{
 const r=e.currentTarget.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((e.clientX-r.left)/(r.width-44)*(n-1))))
-$('#readout').textContent='Dia '+(366-n+i)+'  /  '+fmt(series[365-n+i])+' pts · simulação'
+$('#readout').textContent='Day '+(366-n+i)+'  /  '+fmt(series[365-n+i])+' pts · simulation'
 }
-$('#ranges').addEventListener('click',()=>$('#readout').textContent='Selecione um ponto para consultar a série')
+$('#ranges').addEventListener('click',()=>$('#readout').textContent='Select a point to inspect the series')
 window.onresize=plot
 const theses=[
-['Dados e licenciamento','A tese societária é financiar a construção de referências para mercados fragmentados. A receita potencial viria de assinaturas de dados e licenças de uso dos índices.','Quantas praças têm observações independentes? Quanto custa manter cada série e quantos clientes aceitariam pagar por ela?'],
-['Capital para insumos','Estudar operações que alinhem o vencimento do crédito à venda da safra. O fluxo de caixa depende de produção, preço realizado e capacidade de pagamento.','Testar inadimplência por safra, concentração por cultura, garantias e perdas em cenários de quebra de produção.'],
-['Risco de base','Comparar preços locais com referências mais amplas para avaliar se uma estratégia de proteção acompanha de fato a receita do produtor.','Medir a diferença entre o preço de venda e a referência. Avaliar liquidez, contraparte e custos em períodos de estresse.']]
+['Data licensing','Develop price references for fragmented physical markets. Revenue could come from subscriptions and index licences.','How many locations have independent sources? What does each series cost to maintain and which customers would pay for access?'],
+['Working capital for inputs','Align loan maturities with crop sales. Cash flow depends on yields, realised prices and repayment capacity.','Test defaults by season, crop concentration, collateral and losses in a failed harvest.'],
+['Basis risk','Compare regional prices with wider benchmarks to assess how closely a hedge tracks farm revenue.','Measure the gap between sale prices and the benchmark. Test liquidity, counterparty risk and costs under stress.']]
 document.querySelectorAll('.tabs button').forEach((b,i)=>b.onclick=()=>{
 $('.chosen').classList.remove('chosen');b.classList.add('chosen')
-const [t,p,q]=theses[i];$('.thesis').innerHTML='<div><small>Tese em estudo</small><h3>'+t+'</h3><p>'+p+'</p></div><div><small>Diligência</small><p>'+q+'</p></div>'})
+const [t,p,q]=theses[i];$('.thesis').innerHTML='<div><small>Proposed thesis</small><h3>'+t+'</h3><p>'+p+'</p></div><div><small>Due diligence</small><p>'+q+'</p></div>'})
 $('.chosen').click()
 fetch('https://vdlmabavnssdphgqodvk.supabase.co/rest/v1/akin_2027_press?select=published_on,publisher,headline,url&published=eq.true&order=published_on.desc',{headers:{apikey:'sb_publishable_oviwTQ9ZX4PBRmXxSSI2Qw_AAGqjavI'}}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(rows=>{
-const links=rows.filter(x=>x.url.startsWith('https://')).map(x=>{const a=document.createElement('a'),d=document.createElement('small');a.href=x.url;d.textContent=x.publisher+' · '+x.published_on.split('-').reverse().join('/');a.append(d,x.headline+' ↗');return a})
+const translations={'2026-07-13':'AKIN announces a BRL 10 million target to expand AgroDeri','2025-11-06':'AgroDeri and AgrInvest connect agriculture and capital markets'}
+const links=rows.filter(x=>translations[x.published_on]).filter(x=>x.url.startsWith('https://')).map(x=>{const a=document.createElement('a'),d=document.createElement('small');a.href=x.url;d.textContent=x.publisher+' · '+x.published_on;a.append(d,translations[x.published_on]+' ↗');return a})
 $('#news').replaceChildren(...links)
-}).catch(()=>console.warn('Imprensa em modo local'))
+}).catch(()=>console.warn('Local press archive'))
 </script></html>

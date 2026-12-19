@@ -5,3 +5,9 @@ O gráfico é uma simulação determinística. As teses são hipóteses de traba
 As cores foram estimadas a partir dos avatares @akin.tec e @agroderiv. Foto agrícola do Unsplash (photo-1500382017468-9049fed747ef).
 
 A tabela akin_2027_press usa RLS. A chave publicável no cliente permite a leitura dos registros publicados. Mantenha apenas conteúdo público nessa tabela. A migração inicial já foi aplicada. Em caso de falha de rede o HTML contém duas referências estáticas, que também devem ser revisadas ao retirar uma notícia.
+
+## Diretriz editorial da AKIN S.A.
+Segundo a administração, a AKIN deixou de atuar como prestadora de serviços de ativos virtuais. Não apresentar PSAV ou SPSAV como enquadramento atual, nem atribuir à companhia custódia ou intermediação de ativos virtuais. Preservar documentos históricos com data e contexto. Verificar a entidade e o escopo de qualquer atividade regulada antes de anunciá-la. Publicar somente versões aprovadas de políticas destinadas ao público.
+
+## akin.fund
+Inglês em index.html e português em pt.html. A raiz usa o país estimado pela Vercel e respeita akin_lang. /en.html força a versão inglesa. A seção de governança contém resumos públicos. Vercel Web Analytics carrega após escolha afirmativa em akin_metrics. Preferências expiram em 180 dias.
