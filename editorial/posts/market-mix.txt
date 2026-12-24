@@ -1,0 +1,45 @@
+2026-12-24|analysis|1
+https://www.fao.org/worldfoodsituation/foodpricesindex/en/|FAO · Food Price Index
+https://www.fao.org/3/ca9509en/ca9509en.pdf#page=78|Cluff & Mustafa · Revisions to the FAO Food Price Indices · Food Outlook 06/2020
+[pt]
+preco-medio-e-volume-por-praca
+Como o preço médio pode subir se todas as praças caíram?
+Duas praças pagam R$ 2 a menos por saca, mas a média das vendas sobe R$ 10. A explicação está na distribuição do volume vendido entre as praças.
+
+## O que mudou nas vendas?
+Imagine uma cooperativa que vendeu 1.000 sacas de soja de 60 kg em cada uma de duas semanas. A qualidade, o prazo de pagamento e as condições de frete são comparáveis. Os preços e volumes são hipotéticos.
+Na primeira semana, a praça A comprou 800 sacas a R$ 100 e a praça B comprou 200 a R$ 120. Para obter o preço médio recebido, divida a receita total pelo número de sacas.
+> Semana 1 = (800 × 100 + 200 × 120) ÷ 1.000 | Média de R$ 104 por saca
+Na segunda semana, cada comprador reduziu o preço em R$ 2. Desta vez, a cooperativa vendeu 200 sacas na praça A e 800 na B.
+> Semana 2 = (200 × 98 + 800 × 118) ÷ 1.000 | Média de R$ 114 por saca
+A receita bruta aumentou R$ 10 mil. A praça que pagava mais passou de 20% para 80% do volume. Um produtor que só pudesse entregar na praça A teria visto o preço cair de R$ 100 para R$ 98.
+
+## Quanto da mudança veio dos preços?
+Refaça a conta com os preços da segunda semana e os volumes da primeira. Assim, a distribuição das vendas fica constante.
+> (800 × 98 + 200 × 118) ÷ 1.000 = R$ 102 por saca
+Com os mesmos pesos, a queda foi de R$ 2 por saca. A redistribuição das vendas acrescentou R$ 12 por saca, levando a média de R$ 102 a R$ 114. O saldo dos dois efeitos foi a alta de R$ 10 observada pela cooperativa.
+
+## Qual número levar à reunião comercial?
+Para explicar o faturamento, use a média ponderada pelos volumes efetivamente vendidos. Para avaliar a evolução das ofertas nas mesmas praças, mostre também a comparação com pesos constantes. Se uma praça ficou sem cotação, destaque a lacuna antes de comparar os períodos.
+A escolha dos pesos também importa nos índices. A FAO combina cinco índices de grupos de alimentos com base na participação média de cada grupo nas exportações de 2014 a 2016. A revisão publicada em junho de 2020 explica essa escolha. O exemplo das duas praças ilustra o efeito dos pesos e não reproduz o cálculo da FAO nem define a metodologia do Índice AKIN.
+[en]
+average-price-and-regional-sales-mix
+How can the average price rise when prices fall in every market?
+Two buyers each cut their price by BRL 2 per bag, yet a cooperative earns BRL 10 more per bag on average. The explanation lies in where it sold its crop.
+
+## What changed in the sales mix?
+Suppose a cooperative sold 1,000 bags of soybeans in each of two weeks. Each bag weighs 60 kg. Quality, payment terms and freight arrangements are comparable. All prices and volumes are hypothetical.
+In week one, market A bought 800 bags at BRL 100 and market B bought 200 at BRL 120. Divide total sales revenue by the number of bags to find the average price received.
+> Week 1 = (800 × 100 + 200 × 120) ÷ 1,000 | Average of BRL 104 per bag
+In week two, each buyer cut its price by BRL 2. This time, the cooperative sold 200 bags in market A and 800 in B.
+> Week 2 = (200 × 98 + 800 × 118) ÷ 1,000 | Average of BRL 114 per bag
+Gross revenue rose by BRL 10,000. The higher-paying market went from 20% to 80% of total volume. A producer who could only deliver to market A would have seen the price fall from BRL 100 to BRL 98.
+
+## How much of the change came from prices?
+Apply the second week's prices to the first week's volumes. This holds the sales mix constant.
+> (800 × 98 + 200 × 118) ÷ 1,000 = BRL 102 per bag
+At constant weights, the price fell by BRL 2 per bag. Shifting sales between markets added BRL 12 per bag, taking the average from BRL 102 to BRL 114. Together, the two effects explain the cooperative's BRL 10 increase.
+
+## Which figure belongs in a sales meeting?
+To explain revenue, use the average weighted by actual sales volumes. To track bids in the same markets over time, show the constant-weight comparison alongside it. If a market has no quote, flag the gap before comparing periods.
+Weights also matter in price indices. FAO combines five food commodity group indices using each group's average share of exports in 2014–2016. Its June 2020 review explains that choice. The two-market example illustrates the effect of weights. It neither replicates FAO's calculation nor defines the AKIN Index methodology.
