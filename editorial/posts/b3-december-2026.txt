@@ -1,0 +1,39 @@
+2026-12-25|news|1
+https://www.b3.com.br/pt_br/solucoes/plataformas/puma-trading-system/para-participantes-e-traders/calendario-de-negociacao/feriados/#panel7a|B3 · Calendário do mercado 2026 · Dezembro
+https://www.b3.com.br/en_us/solutions/platforms/puma-trading-system/for-members-and-traders/trading-calendar/holidays/#panel7a|B3 · Market Calendar 2026 · December
+[pt]
+b3-feriados-dezembro-2026
+B3 sem pregão no Natal e em 31 de dezembro. Como comparar ofertas de milho?
+A B3 não negocia derivativos listados em 24, 25 e 31 de dezembro de 2026. Quem recebe uma oferta física nessas datas precisa conferir quando a referência futura foi registrada.
+
+## O que muda na tela de preços
+O calendário da B3 para 2026 inclui a véspera de Natal, o Natal e o último dia do ano entre as datas sem negociação de derivativos listados. A pausa abrange os contratos futuros agrícolas da bolsa. Cada comprador de milho pode ter seu próprio expediente para negócios físicos.
+Na sexta-feira, 25 de dezembro, uma tela consultada às 10h pode mostrar um preço de quarta-feira, 23 de dezembro. A hora de atualização da tela indica quando o sistema buscou o dado. Para saber quando o mercado formou o preço, procure a data do último negócio ou do ajuste, conforme o campo exibido.
+
+## Uma diferença de R$ 3 por saca entre duas datas
+Imagine que um comprador ofereça R$ 69 por saca de 60 kg em 25 de dezembro. Para o vencimento escolhido, a última referência futura disponível no exemplo é de R$ 72 por saca, registrada em 23 de dezembro. Os valores são hipotéticos.
+> Oferta de 25/12 menos referência de 23/12 | R$ 69 − R$ 72 = −R$ 3 por saca
+O cálculo mostra a distância até a referência anterior. Ele não mede a base com preços simultâneos. Se a planilha repetir R$ 72 no dia 25 e marcar variação de 0%, o leitor pode confundir ausência de pregão com estabilidade de preço.
+Para comparar duas propostas recebidas no feriado, a cotação futura pode até sair da conta. Se outro comprador oferecer R$ 70 por saca, mas exigir frete adicional de R$ 1,50 por saca, sobram R$ 68,50. Mantidas as demais condições, a primeira oferta rende R$ 0,50 a mais por saca, ou R$ 500 em mil sacas.
+
+## O que registrar antes de 31 de dezembro
+Separe a data e a hora da oferta física, o prazo de validade e a praça de entrega. Em campos próprios, anote o vencimento do futuro, o tipo de preço e a data da observação. Se precisar carregar a última referência para o relatório, mantenha a data original e identifique o dia sem pregão.
+Quando a negociação voltar, peça uma oferta física atualizada antes de recalcular a base. Assim, uma proposta vencida também não entra na comparação como se ainda estivesse disponível.
+[en]
+b3-december-2026-holidays
+B3 closes for Christmas and December 31. How should growers compare corn bids?
+B3 has no listed derivatives trading on December 24, 25 or 31, 2026. Growers receiving a cash bid on those dates should check when the futures reference was recorded.
+
+## Reading a price screen during the break
+B3’s 2026 calendar lists Christmas Eve, Christmas Day and the last day of the year as closures for listed derivatives. This includes the exchange’s agricultural futures. Individual corn buyers may follow their own schedules for physical purchases.
+At 10 a.m. on Friday, December 25, a screen could display a price from Wednesday, December 23. A refresh time tells you when the system retrieved the data. Look for the date of the last trade or the trading date of the settlement price to identify the trading session.
+
+## A BRL 3 gap across two dates
+Suppose a buyer bids BRL 69 per 60 kg bag on December 25. For the selected contract month, the most recent futures reference in this example is BRL 72 per bag, recorded on December 23. Both prices are hypothetical.
+> December 25 bid less December 23 reference | BRL 69 − BRL 72 = −BRL 3 per bag
+The gap measures the bid against an earlier reference. It cannot establish a simultaneous cash and futures basis. A spreadsheet that repeats BRL 72 on December 25 and reports a 0% change can make a market closure look like a day of stable prices.
+Growers comparing two holiday bids can leave futures out of that calculation. If a second buyer offers BRL 70 per bag but requires BRL 1.50 per bag in extra freight, the net bid is BRL 68.50. All else equal, the first bid pays BRL 0.50 more per bag, or BRL 500 across 1,000 bags.
+
+## What to record before December 31
+Log the cash bid’s date, time, expiry and delivery location. In separate fields, record the futures contract month, price type and observation date. If a report needs to carry the last reference forward, retain the original date and flag the market closure.
+When trading resumes, request a fresh cash bid before recalculating basis. That keeps an expired offer from entering the comparison as though it were still available.
