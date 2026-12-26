@@ -1,0 +1,41 @@
+2026-12-26|guide|1
+https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf|Banco Central do Brasil · Caderno de Educação Financeira · 2026
+https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator|Investor.gov · Compound Interest Calculator
+[pt]
+insumos-prazo-fornecedor-ou-credito
+Insumos agrícolas a prazo ou com crédito? Compare o custo na colheita
+Um fornecedor pede R$ 100 mil à vista ou R$ 108 mil em seis meses. Um banco oferece crédito a 1,2% ao mês. Qual é a maior tarifa que o financiamento suporta antes de perder a vantagem?
+
+## Comece pelo preço à vista
+Imagine uma compra de fertilizante em 15 de janeiro de 2027, com pagamento único em 15 de julho de 2027. Quantidade, formulação, frete e entrega são iguais nas duas propostas. As datas e os valores são hipotéticos.
+Ao aceitar o prazo, o produtor mantém R$ 100 mil no caixa em janeiro e paga R$ 8 mil a mais em julho. O custo de adiar o pagamento é de 8% sobre o preço à vista. Para achar a taxa mensal equivalente, procure a taxa que, aplicada seis vezes, transforma R$ 100 mil em R$ 108 mil.
+> Custo em seis meses = 108.000 ÷ 100.000 − 1 = 8% | Taxa mensal = (1,08)^(1/6) − 1 ≈ 1,291%
+Dividir 8% por seis daria 1,333% ao mês. Essa divisão ignora a capitalização composta e altera a comparação com a taxa do banco.
+
+## A tarifa que muda o resultado
+Suponha que o banco libere R$ 100 mil líquidos em janeiro para quitar a compra à vista. A dívida acumula juros compostos de 1,2% ao mês e vence integralmente em julho. Antes de qualquer tarifa, a conta é a seguinte.
+> Saldo em julho = R$ 100.000 × (1,012)^6 | Total = R$ 107.419,49
+A diferença para os R$ 108 mil do fornecedor é de R$ 580,51. Esse é o limite, em valores de julho, para todas as despesas adicionais do crédito. Uma tarifa única de R$ 900 no vencimento eleva o pagamento a R$ 108.319,49. Com ela, o prazo do fornecedor custa R$ 319,49 a menos.
+
+## E se a tarifa vier descontada na liberação?
+Se o banco descontar R$ 900 de um empréstimo de R$ 100 mil em janeiro, sobram R$ 99.100 para pagar a nota. O produtor precisa completar R$ 900 naquele dia. Nesse cenário, registre a saída de janeiro em separado e considere seu custo até julho. Não some a mesma tarifa outra vez no vencimento.
+Peça o valor líquido liberado e o calendário de pagamentos, incluindo seguros, tributos e demais encargos aplicáveis. Se houver parcelas intermediárias, compare os fluxos nas datas efetivas. A fórmula de pagamento único deixa de valer. Confira também se o dinheiro da venda da safra entra antes do vencimento, mesmo que a colheita já tenha terminado.
+[en]
+farm-inputs-supplier-terms-or-credit
+Farm inputs on supplier terms or bank credit? Compare costs at harvest
+A supplier quotes BRL 100,000 now or BRL 108,000 in six months. A bank offers credit at 1.2% per month. How much can the bank charge in fees before the loan loses its advantage?
+
+## Start with the cash price
+Consider a fertiliser purchase on January 15, 2027, with a single payment due on July 15, 2027. Both quotes cover the same quantity, formulation, freight and delivery. All dates and figures are hypothetical.
+Taking the supplier’s terms leaves BRL 100,000 in the farm’s account in January and adds BRL 8,000 to the July bill. The six-month cost is 8% of the cash price. To find the equivalent monthly rate, work out what rate would turn BRL 100,000 into BRL 108,000 over six compounding periods.
+> Six-month cost = 108,000 ÷ 100,000 − 1 = 8% | Monthly rate = (1.08)^(1/6) − 1 ≈ 1.291%
+Dividing 8% by six gives 1.333% per month. That shortcut ignores compounding and distorts the comparison with the bank’s rate.
+
+## The fee that changes the outcome
+Suppose the bank provides BRL 100,000 in net proceeds in January to pay the supplier immediately. Interest compounds at 1.2% per month and the entire loan falls due in July. Before fees, the calculation is straightforward.
+> July balance = BRL 100,000 × (1.012)^6 | Total = BRL 107,419.49
+The gap to the supplier’s BRL 108,000 is BRL 580.51. That is the break-even amount for all additional borrowing costs expressed in July money. A single BRL 900 fee at maturity raises the bill to BRL 108,319.49. With that fee, the supplier’s terms cost BRL 319.49 less.
+
+## What if the bank deducts the fee upfront?
+If the bank deducts BRL 900 from a BRL 100,000 loan in January, the grower receives BRL 99,100 and must contribute BRL 900 that day to settle the invoice. Record that January outflow separately and account for its cost through July. Do not count the same fee again at maturity.
+Ask for net proceeds and a payment schedule covering insurance, taxes and other applicable charges. If instalments fall due along the way, compare cash flows on their actual dates. The single-payment formula no longer applies. Check when the buyer will pay for the crop, too. Harvest may be over before the sale proceeds reach the farm’s account.
