@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape as e
 from datetime import date
 import re,json,os
+from urllib.parse import quote
 os.chdir(Path(__file__).resolve().parents[1])
 base='https://www.akin.fund'
 posts=[]
@@ -79,6 +80,30 @@ for lang,other in [('en','pt'),('pt','en')]:
             content=f"""<div class="cover"><small>{t('Editorial desk','Publicações')}</small><h1>AKIN Insights</h1><p>{desc}</p></div>
             <div class="filters"><input type="search" aria-label="{t('Search','Buscar')}" placeholder="{t('Search publications','Buscar publicações')}"><select aria-label="{t('Category','Categoria')}"><option value="">{t('All categories','Todas as categorias')}</option>{opts}</select><a href="{feed}">RSS</a></div>
             <div class="stories">{''.join(map(card,posts))}</div><p id="empty" role="status" hidden>{t('No results. Try a different term or category.','Nenhum resultado. Tente outro termo ou categoria.')}</p>"""
+        def contribution(comment=False):
+            fields="" if comment else f"""<label>{t('Contact email (private)','E-mail para contato (privado)')}<input required type="email" name="email" maxlength="254"></label>
+            <label>{t('Working title','Título provisório')}<input name="title" minlength="5" maxlength="160" required></label>"""
+            label=t('Comment','Comentário') if comment else t('Pitch or full article, including sources','Sugestão de pauta ou artigo completo, com fontes')
+            notice=t('I agree to publication of this name and comment after moderation.','Autorizo a publicação deste nome e comentário após moderação.') if comment else t('I own this text and agree to private editorial review and contact. Publication requires a separate agreement.','Sou autor do texto e aceito a avaliação privada e o contato da redação. A publicação depende de um novo acordo.')
+            submit=t('Submit for moderation','Enviar para moderação') if comment else t('Send to the editors','Enviar à redação')
+            return f"""<form class="inbox" data-kind="{'comment' if comment else 'article'}">
+            <label>{t('Name or pen name','Nome ou pseudônimo')}<input name="author" minlength="2" maxlength="70" required></label>{fields}
+            <label>{label}<textarea name="body" minlength="8" maxlength="{1500 if comment else 15000}" rows="{4 if comment else 9}" required></textarea></label>
+            <label hidden>Website<input name="website" tabindex="-1" autocomplete="off"></label>
+            <small>{t('Do not include confidential information.','Não inclua informações confidenciais.')} <a href="{home}#privacy">{t('Privacy','Privacidade')}</a></small>
+            <label class="agree"><input type="checkbox" required>{notice}</label>
+            <button type="submit" disabled>{submit}</button><p role="status"></p><noscript>{t('Enable JavaScript to submit.','Ative o JavaScript para enviar.')}</noscript></form>"""
+        pitch=f"""<details id="contribute"><summary>{t('Write for AKIN Insights','Escreva para o AKIN Insights')}</summary>
+        <p>{t('What have you seen in the field, at a port or on a trading desk? Describe one decision, where it happened and which sources support your account.','O que você observou na lavoura, no porto ou na mesa de operações? Conte uma decisão concreta, onde ela ocorreu e quais fontes sustentam o relato.')}</p>{contribution()}</details>"""
+        if p:
+            link=quote(base+url,safe='')
+            subject=quote(title,safe='')
+            networks=[('WhatsApp','https://wa.me/?text='+subject+'%20'+link),('LinkedIn','https://www.linkedin.com/sharing/share-offsite/?url='+link),('X','https://twitter.com/intent/tweet?text='+subject+'&url='+link),('Facebook','https://www.facebook.com/sharer/sharer.php?u='+link)]
+            share=''.join(f'<a target="_blank" rel="noopener noreferrer" href="{e(h)}">{n}</a>' for n,h in networks)
+            toolbar=f"""<div class="social"><button hidden id="native">{t('Share','Compartilhar')}</button>{share}<button id="copy" hidden>{t('Copy link','Copiar link')}</button><a href="#discussion">{t('Comment','Comentar')}</a><span role="status"></span></div>"""
+            content=content.replace('</h1>','</h1>'+toolbar,1).replace('</article>',f"""</article><div class="community"><details id="discussion"><summary>{t('Reader comments','Comentários dos leitores')}</summary><div id="responses" aria-live="polite"></div>{contribution(True)}</details>{pitch}</div>""")
+        else:
+            content=content.replace('<div class="filters">',pitch+'<div class="filters">')
         alts=''.join(f'<link rel="alternate" hreflang="{l}" href="{base+path(l,p)}">' for l in ['en','pt','x-default'])
         publish(url,f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | AKIN Insights</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{base+url}">{alts}

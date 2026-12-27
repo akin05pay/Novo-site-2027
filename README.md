@@ -23,3 +23,11 @@ Execute python3.12 editorial/build.py na raiz. Revise as duas capas, páginas, f
 Comece por uma decisão concreta, como aceitar uma caixa de manga para uma viagem. Explique a propriedade física que muda essa decisão. Mostre o efeito econômico com unidades e uma conta que o leitor consiga refazer. Apresente cada instrumento quando surgir o problema que ele tenta resolver. Identifique o risco residual e quem o suporta. Formule a objeção mais forte, uma alternativa simples e uma observação que faria a AKIN rever a hipótese. Retome a cena inicial no fechamento. Varie o formato e, em notícias, abra pelo fato verificado.
 
 Use fontes primárias para dados e literatura acadêmica pertinente para os mecanismos. Separe valor da produção, faturamento e liquidez, dados e simulações, propostas e produtos disponíveis. Não deduza ausência de seguro ou de mercado físico da falta de futuros. Alterne culturas, praças e etapas, do financiamento de insumos à venda, à formação de referências e à possível proteção de preço.
+
+## Participação no AKIN Insights
+
+O gerador inclui links de compartilhamento por idioma. Em cada artigo, #discussion abre a área de comentários. Em artigos e índices, #contribute recebe pautas e textos completos.
+
+No Table Editor do Supabase, filtre akin_insights_inbox por status pending. Revise o conteúdo e remova dados pessoais antes de aprovar. Altere para published apenas comentários autorizados para exibição pública. Use declined para recusar e reviewed para registrar análise. As propostas ficam privadas. Combine autorização, crédito e edição com o autor antes de preparar um post bilíngue em editorial/posts. Nunca copie o e-mail de contato para o site ou o Git.
+
+Comece cada pauta com uma decisão concreta do produtor. Mostre a unidade, o risco, a referência observável e o que permanece descoberto. Separe dados reais de simulações e projetos futuros de produtos disponíveis.

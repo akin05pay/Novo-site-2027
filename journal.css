@@ -52,3 +52,23 @@
 #history summary{font-size:17px}
 .sources{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;color:#524371;font-size:14px}
 @media(max-width:760px){.milestones{display:block}.angels{display:flex;align-items:center;gap:22px;margin:18px 0}#history ol li{grid-template-columns:57px 1fr}#history ul{gap:0}}
+.journal .social{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:24px 0}
+.journal .social a,.journal .social button,.journal .social span{margin:0;font:14px Arial;color:#45385f}
+.journal .social a,.journal .social button{padding:10px 13px;background:white;border:1px solid #ccc5d9;border-radius:6px;text-decoration:none}
+.journal .social a:hover,.journal .social button:hover{background:#e4dcf6}
+.community{max-width:740px;margin:auto}
+.journal details{border-block-start:1px solid #c2bdd1;padding:20px 0}
+.journal .cover+details{background:#e8e3f2;padding:18px 24px}
+.journal summary{font-size:20px;letter-spacing:-.03em;color:#403160;cursor:pointer}
+.journal .inbox{display:grid;gap:14px;margin-top:20px;max-width:740px}
+.journal .inbox label:not([hidden]){display:grid;gap:5px;font-size:15px}
+.journal .inbox textarea,.journal .inbox input{font:16px Arial;border:1px solid #b8b0ce;border-radius:5px;padding:12px;width:100%;min-width:0;resize:vertical}
+.journal .inbox label.agree{grid-template-columns:18px 1fr;gap:10px;align-items:start}
+.journal .inbox input[type=checkbox]{height:18px;margin:3px 0;accent-color:#493874}
+.journal .inbox small{font:14px/1.4 Arial;letter-spacing:0;text-transform:none}
+.journal .inbox button{background:#392858;color:white;justify-self:start;padding:12px 20px}
+.journal .inbox button:disabled{opacity:.6}
+.journal .inbox p{margin:0;color:#493874}
+#responses{font-size:16px;overflow-wrap:anywhere;padding:20px 0}
+#responses p{white-space:pre-wrap}
+.journal #consent{z-index:10}
