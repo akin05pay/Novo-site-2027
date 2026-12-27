@@ -1,0 +1,92 @@
+2026-12-27|analysis|1
+https://postharvest.ucdavis.edu/produce-facts-sheets/mango|UC Davis · Mango
+https://servicodados.ibge.gov.br/api/v3/agregados/5457/periodos/2024/variaveis/214%7C215?localidades=N1%5Ball%5D%7CN3%5B23%5D&classificacao=782%5B40262%5D|IBGE · PAM 5457 · 2024
+https://api.worldbank.org/v2/country/BRA/indicator/PA.NUS.FCRF?date=2024&format=json|World Bank · BRL/USD · 2024
+https://api.crossref.org/works/10.2307/1885623|M. Kawai · Quarterly Journal of Economics · 1983 · DOI 10.2307/1885623
+https://www.iosco.org/library/pubdocs/pdf/IOSCOPD415.pdf|IOSCO · Principles for Financial Benchmarks · 2013
+https://www.gov.br/agricultura/pt-br/assuntos/riscos-seguro/seguro-rural/seguro-rural|MAPA · Seguro Rural
+https://www.cmegroup.com/education/courses/introduction-to-futures/understanding-futures-expiration-contract-roll.html|CME Group · Futures settlement
+[pt]
+manga-ceara-indice-mercado-futuro
+A manga amadurece no caminhão. Como negociar o preço dela para daqui a três meses?
+Uma caixa de manga pode perder o comprador sem perder um grama. Para desenhar um mercado futuro no Ceará, a primeira pergunta é o que ainda se pode prometer quando a fruta muda a cada hora.
+
+## Duas caixas saem do mesmo pomar
+Imagine duas caixas de manga Tommy Atkins colhidas na mesma manhã no Ceará. Uma segue direto para o galpão de embalagem. A outra espera um caminhão. Na chegada, ambas pesam 20 kg. O comprador precisa de fruta que aguente mais uma viagem e só aceita a primeira para esse destino. A segunda ainda pode ir para uma indústria de polpa, a outro preço.
+O que a balança deixou escapar? O tempo de vida comercial que ainda resta à fruta.
+Depois da colheita, a manga continua respirando. O amido se transforma em açúcar, a polpa amolece e uma infecção por antracnose pode se revelar à medida que a fruta amadurece. Baixar demais a temperatura também causa danos. A UC Davis indica 13 °C para mangas fisiologicamente maduras ainda verdes e 10 °C para as parcialmente maduras ou maduras. Até a temperatura adequada depende do estágio da fruta.
+Agora volte à segunda caixa. Se ela for vendida por menos, quanto da diferença representa queda do mercado e quanto representa mudança de qualidade? Sem registrar o destino e a classificação, nem mil notas fiscais resolvem essa dúvida.
+
+## Um mercado de US$ 678 milhões, mas de qual tamanho no Ceará?
+Segundo a Produção Agrícola Municipal do IBGE, o Brasil produziu 1.861.362 toneladas de manga em 2024. O valor da produção foi de R$ 3,65 bilhões, cerca de US$ 678 milhões ao câmbio médio anual de R$ 5,389 por dólar do Banco Mundial. No Ceará, foram 45.091 toneladas e R$ 69,27 milhões.
+Esses valores medem a produção. Para saber se um contrato regional teria liquidez, precisamos de outro número. Em quantas semanas compradores e vendedores independentes negociaram a mesma classe de manga, na mesma praça, em condições comparáveis?
+A manga já tem mercado físico. O que a AKIN quer investigar, para ela e dezenas de outros alimentos, é se há negócios observáveis suficientes para formar uma referência pública que sirva a quem precisa combinar um preço hoje para entregar no futuro.
+
+## Por que não guardar a fruta até o vencimento?
+Com um produto estocável, um comerciante pode comprar hoje, pagar pela armazenagem e vender para entrega futura. Essa possibilidade ajuda a ligar os preços das duas datas. Se a manga perde a classificação exigida antes da entrega, o comerciante já não consegue cumprir a mesma promessa com aquele lote.
+Em 1983, o economista Masahiro Kawai estudou a formação de preços à vista e futuros de bens não estocáveis. A manga oferece uma versão concreta desse problema. Ela pode ser armazenada por algum tempo, mas a duração de uma viagem, a variedade e a maturação limitam o intervalo em que duas caixas continuam equivalentes.
+
+## Qual preço entraria no índice?
+Uma hipótese para o Ceará seria medir, em reais por quilo, vendas concluídas de Tommy Atkins de classe e maturação definidas, retiradas no galpão de uma praça delimitada, para consumo fresco e com prazo de pagamento comum. A fruta para polpa teria série separada. O frete até o comprador ficaria fora desse preço.
+Cada exigência melhora a comparação e reduz a amostra. Se um único comprador dominar a semana, publicar uma média com duas casas decimais pode dar uma falsa impressão de precisão. Antes de calcular, seria preciso definir limites de concentração, fontes independentes, regras de correção e quando suspender a divulgação por falta de dados. Os princípios da IOSCO para índices financeiros orientam essa discussão.
+E há um teste incômodo. Se a melhor fruta for vendida por contratos privados e só as sobras aparecerem na plataforma, o índice poderá medir o preço da sobra. Para descobrir isso, é preciso compará-lo com negócios de fora da plataforma, preservando a confidencialidade.
+
+## O que o produtor conseguiria proteger?
+Considere um exemplo hipotético de liquidação financeira. Um produtor e uma contraparte combinam uma referência de R$ 3,00/kg para 10.000 kg. Se o índice terminar em R$ 2,60/kg, a contraparte paga a diferença ao produtor. Se terminar acima de R$ 3,00, o produtor paga a diferença. A fruta é vendida separadamente.
+> Proteção = (R$ 3,00 − R$ 2,60) × 10.000 kg = R$ 4.000
+Suponha que 8.000 kg sejam aceitos a R$ 2,60/kg e 2.000 kg sigam para polpa a R$ 1,20/kg. A venda rende R$ 23.200. Somando o ajuste, entram R$ 27.200 antes de custos. Ainda faltam R$ 2.800 para os R$ 30 mil esperados com toda a fruta na primeira classe.
+Essa diferença tem endereço. São os 2.000 kg reclassificados, multiplicados pela diferença de R$ 1,40/kg entre os dois destinos. O contrato acompanhou a referência de preço. O risco de qualidade ficou com o produtor.
+O seguro faz outra pergunta. Qual evento causou o dano e o que a apólice cobre? Há seguros agrícolas que independem de uma bolsa de futuros. Perdas no transporte ou deterioração após a colheita exigem avaliação específica das coberturas e exclusões. A existência de um índice, por si só, não garante indenização.
+
+## Do insumo à venda, quem assume cada risco?
+Meses antes da colheita, o produtor pode comprar insumos a crédito ou combinar uma troca por produção futura, o barter. Se deve entregar 2.000 kg de uma classe específica, o contrato precisa dizer o que acontece se a fruta for rebaixada. O credor precisa conhecer a capacidade de entrega e a regra de substituição.
+Na arquitetura proposta para a AgroDeri, o aplicativo registraria os compromissos da safra. No marketplace, o produtor compararia ofertas para fruta fresca e polpa. O terminal mostraria preços, datas e fontes. Só negócios confirmados e elegíveis poderiam alimentar o cálculo independente do índice.
+Uma indústria que teme pagar mais pela matéria-prima poderia assumir a outra ponta da proteção. Mas, se ela compra manga para produzir polpa, por que aceitaria um índice de fruta fresca? Talvez não aceite. Esse desencontro pode justificar uma segunda referência ou tornar um contrato bilateral mais útil que um futuro padronizado.
+Em uma negociação descentralizada, as partes poderiam combinar posições diretamente. Ainda seria preciso verificar quem informa o preço, quem deposita garantias, como contestar um erro e quem absorve uma inadimplência. Uma eventual operação dependeria de estrutura jurídica e regulatória adequada. A AKIN não oferece esse contrato de manga.
+
+## Quando abandonar a hipótese de uma bolsa regional?
+Antes de propor um futuro, a AKIN pode testar a referência em safras que não entraram no seu desenho. Para os mesmos lotes, comparar a receita sem proteção, com o ajuste simulado e com contratos a termo disponíveis. Incluir custos, semanas sem preço e a necessidade de caixa para garantias. Medir com que frequência a receita fica abaixo do custo de produção e o tamanho médio do déficit nessas ocasiões.
+Se a proteção falhar justamente nas semanas de maior perda, ou depender de um comprador sem concorrência, a hipótese precisa ser revista. Um boletim de preços pode continuar útil mesmo sem um derivativo.
+A segunda caixa mostra por onde começar. Antes de perguntar quanto vale uma manga daqui a três meses, precisamos saber por quanto tempo ela ainda pode cumprir a viagem prometida ao comprador.
+[en]
+ceara-mango-price-index-futures
+Mangoes ripen in transit. How can growers agree on a price three months ahead?
+A crate of mangoes can lose its buyer without losing a gram. Designing a futures market in Ceará, Brazil, starts with a question about what a grower can promise when the fruit changes by the hour.
+
+## Two crates leave the same orchard
+Imagine two crates of Tommy Atkins mangoes harvested on the same morning in Ceará. One goes straight to the packing house. The other waits for a truck. Both weigh 20 kg on arrival. A buyer needs fruit that can withstand another journey and accepts only the first crate for that destination. The second can still go to a pulp processor at a different price.
+What did the scales miss? The fruit’s remaining marketable life.
+Mangoes keep respiring after harvest. Starch turns to sugar, the flesh softens and a latent anthracnose infection can become visible as the fruit ripens. Excessive cooling can also cause damage. UC Davis lists 13°C as optimal for mature-green mangoes and 10°C for partially ripe and ripe fruit. Even the appropriate temperature depends on ripeness.
+If the second crate sells for less, how much reflects a falling market and how much a change in grade? Even a thousand invoices cannot resolve that question if they omit grade and destination.
+
+## A US$678 million crop, but how big is Ceará’s market?
+Brazil produced 1,861,362 tonnes of mangoes in 2024, according to the IBGE municipal agricultural survey. Production value reached BRL 3.65 billion, about US$678 million at the World Bank’s annual average of BRL 5.389 per dollar. Ceará accounted for 45,091 tonnes and BRL 69.27 million.
+Those figures measure production. Assessing liquidity for a regional contract takes a different count. In how many weeks did independent buyers and sellers trade the same grade in the same location on comparable terms?
+Mangoes already have a physical market. For mangoes and dozens of other foods, AKIN wants to investigate whether enough observable trades exist to build a public reference for people agreeing on a price today for future delivery.
+
+## Why not store the fruit until delivery?
+With a storable commodity, a merchant can buy today, pay for storage and sell for future delivery. That possibility helps connect prices across dates. If mangoes lose the required grade before delivery, the merchant can no longer fulfil the same promise with that lot.
+In 1983, economist Masahiro Kawai studied spot and futures pricing for nonstorable commodities. Mangoes illustrate a practical variation on that problem. They keep for a time, but transit, cultivar and ripeness limit how long two crates remain equivalent.
+
+## Which price would enter the index?
+One hypothesis for Ceará is to measure completed sales in Brazilian reais per kilogram for Tommy Atkins mangoes of a defined grade and maturity, collected at packing houses in one specified area, for fresh consumption on common payment terms. Processing fruit would have a separate series. Freight to the buyer would be excluded.
+Each condition improves comparability and reduces sample size. When a single buyer dominates a week, two decimal places can convey false precision. Concentration limits, independent sources, correction rules and reasons to suspend publication for insufficient data should be agreed in advance. IOSCO’s principles for financial benchmarks provide a framework for that discussion.
+Here is an uncomfortable test. If the best fruit sells under private contracts and only surplus lots reach the platform, the index could track the price of leftovers. Detecting that bias requires comparisons with confidential off-platform trades.
+
+## What could a grower protect?
+Consider a hypothetical cash-settled agreement. A grower and a counterparty agree on BRL 3.00/kg for 10,000 kg. If the index ends at BRL 2.60/kg, the counterparty pays the grower the difference. Above BRL 3.00, the grower pays the difference. The fruit sells separately.
+> Settlement = (BRL 3.00 − BRL 2.60) × 10,000 kg = BRL 4,000
+Suppose the buyer accepts 8,000 kg at BRL 2.60/kg and the remaining 2,000 kg go to a processor at BRL 1.20/kg. Physical sales bring in BRL 23,200. With settlement, proceeds reach BRL 27,200 before costs. That leaves a BRL 2,800 gap against the BRL 30,000 expected if all the fruit had made the original grade.
+That shortfall can be traced to the 2,000 downgraded kilograms multiplied by the BRL 1.40/kg spread between destinations. The contract tracked the price reference. The grower retained quality risk.
+Insurance asks a different question. What caused the damage and what does the policy cover? Agricultural insurance can exist without a futures exchange. Transit losses and postharvest deterioration require specific checks of coverage and exclusions. An index alone cannot guarantee a claim payment.
+
+## From inputs to sale, who bears each risk?
+Months before harvest, a grower can buy inputs on credit or exchange future produce for supplies under a barter agreement. If the obligation is 2,000 kg of a specified grade, the agreement needs to address downgrades. The lender needs to understand delivery capacity and substitution terms.
+In the proposed AgroDeri model, the app would record harvest commitments. The marketplace would let growers compare fresh-market and processing bids. The terminal would display prices, dates and sources. Only confirmed eligible trades could feed an independently calculated index.
+A processor concerned about rising input costs might take the other side of a hedge. But why would a pulp processor accept a fresh-fruit index? It might decline. The mismatch could justify another reference or make a bilateral forward more useful than a standardised future.
+Decentralised trading could let participants agree on positions directly. They would still need to establish who reports prices, who posts collateral, how to challenge errors and who bears default losses. Any launch would require an appropriate legal and regulatory framework. AKIN does not offer this mango contract.
+
+## When should we abandon the regional exchange hypothesis?
+Before proposing a future, AKIN could test the reference on harvests excluded from its design. For identical lots, compare unhedged revenue, simulated hedged revenue and available forward contracts. Include costs, missing price weeks and cash needed for margin. Measure how often revenue falls below production cost and the average shortfall when it does.
+If protection fails in the worst weeks or depends on a single unchallenged buyer, the hypothesis needs revision. A price bulletin can still be useful without a derivative.
+The second crate tells us where to start. Before asking what a mango will be worth in three months, we need to know how long it can still make the journey promised to its buyer.
