@@ -1,0 +1,54 @@
+2026-12-28|guide|1
+https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/potassium-for-crop-production|University of Minnesota Extension · Potassium for crop production (2018)
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/commodities/ficha-do-produto-8AA8D0CC9DBDCB54019DC0DEE55D520D.htm|B3 · Futuro de Soja FOB Santos (SOY)
+[pt]
+sacas-soja-tonelada-kcl-barter
+Quantas sacas de soja pagam uma tonelada de KCl entregue na fazenda?
+Em Sorriso, uma diferença de meia saca muda a escolha entre duas propostas. A conta depende de quando o câmbio é fixado e de quem paga o frete.
+
+## A meia saca que decide a compra
+Em 28 de dezembro de 2026, imagine uma produtora de Sorriso, em Mato Grosso, diante de duas propostas para uma tonelada de cloreto de potássio. Um fornecedor pede 21,5 sacas de soja na colheita e entrega o adubo na fazenda. O outro cobra US$ 400 na origem, mais transporte e prazo. Qual deles leva menos soja do armazém em março?
+Todos os preços, datas de entrega e condições comerciais são simulados. No primeiro contrato, a produtora recebe o insumo e se compromete a entregar uma quantidade definida de grãos. Essa troca é chamada de barter. Para comparar, ela quer traduzir o segundo contrato na mesma unidade.
+As duas propostas especificam KCl 0-0-60, um sal de potássio. O 60 indica o teor de potássio expresso em equivalente de K₂O. Uma tonelada desse produto fornece o equivalente a 600 kg de K₂O. Comparar toneladas de formulações diferentes poderia mudar a quantidade de nutriente comprada.
+
+## A mesma data, o mesmo armazém
+Na segunda proposta, o fornecedor converte o preço pela taxa contratual de R$ 5,00 por dólar. Cobra R$ 400 pelo frete até a fazenda e R$ 120 fixos pelo prazo sobre a tonelada. Tudo vence em 31 de março de 2027. Um comprador aceita fixar hoje R$ 120 líquidos por saca de 60 kg para essa data, no mesmo armazém e com o mesmo padrão de qualidade do barter. Suponha iguais os demais custos.
+> US$ 400 × R$ 5,00/US$ + R$ 400 + R$ 120 = R$ 2.520
+> R$ 2.520 ÷ R$ 120 por saca = 21 sacas, ou 1.260 kg
+Se conseguir fechar as duas pontas agora, a segunda proposta poupa meia saca, ou 30 kg. Esquecer o frete faria desaparecer 200 kg de soja da conta. O limite para o transporte é R$ 460 por tonelada. Nesse valor, as duas propostas exigem 21,5 sacas.
+
+## E se o dólar também puxar a soja?
+Se a produtora fixar a soja e deixar o câmbio do adubo em aberto, um dólar a R$ 5,30 eleva a conta para R$ 2.640. São 22 sacas a R$ 120. Agora a troca fixa exige meia saca a menos.
+Um comprador de grãos poderia objetar que a soja local também reage ao dólar. Ele tem razão em questionar o preço constante. Se as duas pontas continuarem abertas e o comprador oferecer R$ 126 líquidos, os mesmos R$ 2.640 equivalem a 20,95 sacas. Uma oferta executável de R$ 122,80 ou mais por saca já derrubaria a conclusão de que o barter fixo vence nesse cenário.
+A referência do contrato SOY da B3 é soja FOB Santos em dólares por tonelada. Para chegar à oferta em Sorriso, ainda importam o transporte até o porto, a demanda local e o prazo. A diferença entre a referência convertida e a oferta local pode mudar durante a espera.
+
+## O que fica com a produtora
+Na troca fixa, a quantidade devida continua em 1.290 kg mesmo se a colheita diminuir, salvo disposição contratual em contrário. Na compra em reais com venda antecipada de soja, também há compromisso de entrega. Em ambos os casos, vale conferir o tratamento de quebra de safra, recusa por qualidade e atraso da contraparte.
+De volta ao armazém, a produtora circula três campos antes de escolher. A data de conversão do dólar, o frete incluído e a validade da oferta de soja mostram se ela consegue garantir a economia de 30 kg.
+Na sua região, qual cláusula costuma mudar mais a conta em sacas, a data de fixação do câmbio ou a responsabilidade pelo frete?
+
+[en]
+soybean-bags-per-tonne-kcl-barter
+How many bags of soybeans pay for a tonne of KCl delivered to the farm?
+In Sorriso, half a bag can change which offer costs less. The answer depends on when the exchange rate is fixed and who pays for transport.
+
+## Half a bag separates two offers
+Imagine a grower in Sorriso, Mato Grosso, Brazil, comparing two offers for a tonne of potassium chloride on December 28, 2026. One supplier will deliver it to her farm in exchange for 21.5 bags of soybeans at harvest. The other quotes USD 400 at origin plus freight and financing. Which deal leaves more grain in her warehouse in March?
+All prices, delivery dates and commercial terms are hypothetical. Under the first agreement, the grower receives an input and commits to delivering a fixed quantity of grain. Brazilian growers call this arrangement barter. She wants to express the second offer in the same units.
+Both suppliers specify 0-0-60 potassium chloride, or KCl, a potassium salt. The 60 denotes potassium content expressed as K₂O equivalent. One tonne of this grade supplies 600 kg of K₂O equivalent. Buying the same weight of a different formulation could change how much nutrient she gets.
+
+## One date and one warehouse
+The second supplier converts the price at a contractual rate of BRL 5.00 per US dollar. Freight to the farm costs BRL 400 and the fixed financing charge is BRL 120 for the tonne. Payment is due March 31, 2027. A buyer will lock in a net BRL 120 per 60 kg bag today for that date, at the same warehouse and grade required under the barter deal. Assume other costs are equal.
+> USD 400 × BRL 5.00/USD + BRL 400 + BRL 120 = BRL 2,520
+> BRL 2,520 ÷ BRL 120 per bag = 21 bags, or 1,260 kg
+If she can lock in both legs now, the second offer saves half a bag, or 30 kg. Leaving freight out would erase 200 kg of soybeans from the calculation. Freight can rise to BRL 460 per tonne before the two offers tie at 21.5 bags.
+
+## What if the dollar lifts soybean prices too?
+If she locks in the soybean sale and leaves the fertilizer exchange rate open, a dollar worth BRL 5.30 raises her bill to BRL 2,640. At BRL 120 per bag that takes 22 bags. The fixed barter deal now costs half a bag less.
+A grain buyer might challenge the assumption that local soybean prices would stand still as the currency moved. If both legs stay open and the buyer bids a net BRL 126, the same BRL 2,640 takes 20.95 bags. A firm bid of BRL 122.80 per bag or more would overturn the conclusion that fixed barter wins in this scenario.
+The B3 SOY futures contract references FOB Santos soybeans in US dollars per tonne. Freight to port, local demand and delivery timing still affect the bid in Sorriso. The gap between the converted benchmark and the local bid can change while she waits.
+
+## What the grower still owes
+Under fixed barter, she still owes 1,290 kg even if the harvest shrinks, unless the contract says otherwise. Buying in reais and selling grain forward also creates a delivery obligation. In either case, it matters how the agreement handles crop failure, quality rejection and delays by the counterparty.
+Back at the warehouse, she circles three items before choosing. The currency fixing date, freight terms and expiry of the grain bid tell her whether she can secure the 30 kg saving.
+In your region, which clause tends to change the bag count more, the exchange rate fixing date or who pays freight?
