@@ -1,0 +1,44 @@
+2026-12-30|analysis|1
+https://www.b3.com.br/pt_br/produtos-e-servicos/negociacao/commodities/ficha-do-produto-8AA8D0CC9DBDCB54019DC0DEE55D520D.htm|B3 · Futuro de Soja FOB Santos (SOY)
+https://transportgeography.org/contents/chapter3/transport-costs/|The Geography of Transport Systems · 3.2 Transport Costs
+[pt]
+soja-frete-ultima-viagem-santos
+Vale mandar duas toneladas de soja a Santos em um caminhão quase vazio?
+Em Rio Verde, a venda no destino parece pagar mais. Uma cobrança mínima por viagem muda a conta de um lote de 62 toneladas.
+
+## A balança marca 62
+Imagine um armazém em Rio Verde, Goiás, em 30 de dezembro de 2026. Dois caminhões já levariam 60 toneladas de soja. Sobram duas. Antes de aceitar uma proposta para entregar o lote inteiro em Santos, a gerente pergunta se o terceiro caminhão cobra pelo peso ou pela viagem. Quanto vale essa pergunta?
+Todos os valores e as condições a seguir são simulados. Um comprador retira as 62 toneladas por R$ 1.900 por tonelada. Outro paga R$ 2.160 por tonelada entregue em um terminal em Santos. Ambos aceitam a mesma qualidade e pagam na mesma data. O segundo exige o lote completo. Para isolar o frete, mantemos iguais os demais custos e supomos que todo o peso será aceito.
+A ficha do futuro de soja da B3 ajuda a localizar a diferença. O contrato SOY tem referência FOB Santos, cotação em dólares por tonelada e tamanho de 34 toneladas. Entregar no portão de um terminal ainda deixa etapas até o embarque no navio. Aqui usamos duas ofertas físicas em reais. As 30 toneladas por viagem são uma condição do transporte simulado, sem relação com o tamanho do contrato financeiro.
+
+## O preço de levar as últimas duas toneladas
+A transportadora reserva até 30 toneladas por R$ 6.600 por viagem. Com o caminhão cheio, são R$ 220 por tonelada. Aplicar essa tarifa média a todo o lote daria R$ 13.640 de frete. Como a diferença entre as ofertas é de R$ 260 por tonelada, a entrega pareceria render R$ 2.480 a mais.
+Mas a terceira viagem também custa R$ 6.600. O frete sobe para R$ 19.800. Na origem, a venda rende 62 × R$ 1.900 = R$ 117.800. No destino, sobram 62 × R$ 2.160 menos R$ 19.800 = R$ 114.120. A retirada na origem ganha por R$ 3.680.
+A explicação cabe na cabine. Mesmo com só duas toneladas, o motorista precisa percorrer a rota. Como explica o capítulo sobre custos de transporte de The Geography of Transport Systems, cargas maiores podem reduzir o custo por unidade. Aqui, o preço por viagem é uma hipótese comercial simplificada. Em uma contratação real, é preciso conferir o piso de frete aplicável à rota e à composição do veículo. A tarifa mínima passa ao vendedor o custo de reservar o espaço que ficou vazio.
+
+## Quanto pode custar uma carona?
+Um economista perguntaria por que comprar uma viagem inteira se outro embarcador pode dividir o caminhão. A diferença bruta entre as ofertas é R$ 16.120. As duas viagens cheias consomem R$ 13.200. Restam R$ 2.920 para levar as duas toneladas, incluindo transbordo, segregação e espera. Nesse limite há empate. Uma proposta firme abaixo dele, com prazo e qualidade garantidos nas mesmas condições, inverte a decisão.
+Para testar uma referência regional de frete, a AKIN poderia comparar o custo previsto com as faturas de lotes de tamanhos diferentes na mesma rota e semana. Se uma tarifa linear por tonelada já explicar tão bem os custos de lotes incompletos quanto um modelo com cobrança mínima, separar essas viagens pouco acrescenta. É uma hipótese de pesquisa.
+Em Rio Verde, a gerente pede uma cotação compartilhada antes de fechar. Nesta simulação, o vendedor responde por atrasos e rejeição até o aceite no terminal. Se a carga compartilhada perder a janela, a economia pode desaparecer. Sem uma oferta compatível, ela escolhe a retirada no armazém.
+Na sua região, qual regra permite dividir uma carga de soja sem perder a identificação de cada lote?
+
+[en]
+soybean-freight-last-truck-santos
+Is it worth sending a nearly empty truck to Santos for two tonnes of soybeans?
+A delivered bid looks better in Rio Verde until a minimum charge per trip changes the economics of a 62-tonne lot.
+
+## The scale reads 62
+Picture a warehouse in Rio Verde, Goiás, Brazil, on December 30, 2026. Two trucks could move 60 tonnes of soybeans. Two tonnes would remain. Before accepting a bid for the entire lot delivered to Santos, the manager asks whether the third truck charges by weight or by trip. How much is that question worth?
+All prices and terms are illustrative. One buyer offers BRL 1,900 per tonne for all 62 tonnes collected at the warehouse. Another offers BRL 2,160 per tonne delivered to a terminal in Santos. Both accept the same grade and pay on the same date. The second buyer requires the entire lot. To isolate freight, assume all other costs are equal and the full weight is accepted.
+The B3 soybean futures specification helps identify the pricing point. The SOY contract references FOB Santos, trades in US dollars per tonne and covers 34 tonnes. Grain arriving at a terminal gate still has stages to go before loading aboard a vessel. We use two physical bids in reais here. The assumed 30 tonnes per trip comes from the freight agreement and is independent of the financial contract size.
+
+## The cost of moving the last two tonnes
+The carrier reserves space for up to 30 tonnes at BRL 6,600 per trip. A full truck costs BRL 220 per tonne. Applying that average to the entire lot gives BRL 13,640 in freight. With a bid spread of BRL 260 per tonne, delivery appears to earn an extra BRL 2,480.
+But the third trip also costs BRL 6,600. Freight rises to BRL 19,800. Pickup yields 62 × BRL 1,900 = BRL 117,800. Delivery leaves 62 × BRL 2,160 less BRL 19,800 = BRL 114,120. Pickup wins by BRL 3,680.
+The explanation sits behind the wheel. Even with just two tonnes aboard, the driver must cover the route. As the transport costs chapter of The Geography of Transport Systems explains, larger shipments can reduce unit costs. The rate here is a simplifying assumption. An actual quote must be checked against any applicable freight floor for the route and vehicle configuration. The minimum charge makes the seller pay for the space left empty.
+
+## What is a shared ride worth?
+An economist might ask why anyone would buy an entire trip if another shipper could share the truck. The gross difference between bids is BRL 16,120. Two full trips consume BRL 13,200. That leaves BRL 2,920 for the last two tonnes, including transfers, segregation and waiting time. That is the break-even point. A firm quote below it that meets the same timing and quality requirements reverses the decision.
+To test a regional freight benchmark, AKIN could compare predicted costs with invoices for different lot sizes on the same route in the same week. If a flat per-tonne rate predicts partial loads as accurately as a model with minimum charges, separating those trips adds little. This is a research hypothesis.
+Back in Rio Verde, the manager requests a shared-load quote before committing. In this example the seller bears delay and rejection risk until terminal acceptance. Missing the delivery window could erase the savings. Without a qualifying offer, she chooses warehouse pickup.
+In your region, what rule lets shippers share a soybean truck while keeping each lot traceable?
