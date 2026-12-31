@@ -1,0 +1,44 @@
+2026-12-31|guide|1
+https://postharvest.ucdavis.edu/produce-facts-sheets/strawberry|UC Davis · Strawberry, Figure 1 (1996)
+https://api.crossref.org/works/10.1016/0925-5214(94)00048-W|Nunes et al. · Postharvest Biology and Technology (1995) · Crossref
+[pt]
+morango-custo-resfriamento
+Quanto vale tirar o morango da fila do resfriamento?
+Em Pouso Alegre, pagar R$ 180 para antecipar o frio só compensa se o comprador reconhecer a diferença na classificação de um lote de 600 kg.
+
+## O relógio começa na colheita
+Imagine uma cooperativa em Pouso Alegre, no sul de Minas Gerais, em 31 de dezembro de 2026. São sete da manhã. Há 600 kg de morangos recém-colhidos e a próxima vaga para resfriar a fruta é às dez. Outra unidade pode começar às sete e meia por R$ 180 a mais. Quantos quilos precisam chegar à banca em vez de virar polpa para pagar essa diferença?
+Mesmo depois de colhido, o morango respira. Consome reservas e libera calor e gás carbônico. A ficha técnica da UC Davis, atualizada em agosto de 1996, registra de 50 a 100 mililitros de CO₂ por quilo por hora a 20 °C e de 6 a 10 a 0 °C. A figura 1 associa esperas superiores a uma hora à redução da parcela comercializável.
+O estudo de Nunes e colegas, publicado em junho de 1995, também relata perda de qualidade após o armazenamento quando o resfriamento demora. Mas a temperatura do ar na câmara pode cair bem antes da temperatura no centro da fruta. O horário de entrada sozinho não revela quanto o comprador vai aceitar.
+
+## Cada quilo preservado vale a diferença
+Na simulação, o comprador paga R$ 12/kg pela fruta de mesa e uma indústria paga R$ 3/kg pela fruta fora do padrão visual que ainda atende aos critérios de segurança e processamento. São valores líquidos na mesma data. A vaga antecipada custa R$ 180 adicionais já com o deslocamento. Os demais custos são iguais. Nenhum valor é cotação de mercado.
+Se a fruta rebaixada ainda rende R$ 3, preservar a primeira classificação acrescenta R$ 9/kg. Dividir R$ 180 por R$ 9 dá 20 kg, ou 3,33% do lote. Com 20 kg há empate. Contar os R$ 12 inteiros faria parecer que bastariam 15 kg. Essa segunda conta só vale se a alternativa render zero e não houver custo de descarte.
+Suponha que a fila normal resulte em 540 kg de mesa e 60 kg para polpa. A receita seria de R$ 6.660. Com a vaga antecipada, 564 kg de mesa e 36 kg para polpa renderiam R$ 6.876. Depois de pagar a diferença, sobram R$ 36 a mais. Esses 24 kg são uma hipótese para testar, sem conversão direta da taxa de respiração em perda comercial.
+
+## Quem escolheu as caixas que foram primeiro?
+Se a cooperativa sempre manda primeiro os melhores frutos, a vantagem pode existir antes de ligar a câmara. Uma forma de investigar é sortear caixas da mesma colheita entre as duas filas, equilibrar maturação e variedade, medir a temperatura da polpa e pedir que o mesmo comprador classifique as caixas sem saber a rota. Repita em dias diferentes e registre também os descartes.
+Se o ganho médio por 600 kg ficar em 20 kg de mesa ou menos, mantidos os preços, os descartes e os custos do exemplo, cai a hipótese de que antecipar o frio aumenta a margem. Uma referência de preços que misture as duas classes também pode subir só porque mais fruta chegou à banca, mesmo com os dois preços parados.
+De volta às sete da manhã, a cooperativa confere se a indústria confirmou a retirada. Até o aceite, ela assume a perda de qualidade e o risco de ficar sem comprador para a segunda classe. Sem esse destino, precisa refazer a conta antes de reservar a vaga.
+Na sua região, qual critério de recebimento mais altera o destino do morango entre mesa e processamento, firmeza, cor ou dano por pressão?
+
+[en]
+strawberries-cost-of-earlier-cooling
+What is it worth to move strawberries up the cooling queue?
+In Pouso Alegre, paying an extra BRL 180 for earlier cooling depends on how a buyer grades a 600 kg lot.
+
+## The clock starts at harvest
+Picture a cooperative in Pouso Alegre, southern Minas Gerais, Brazil, on December 31, 2026. It is 7 a.m. There are 600 kg of freshly picked strawberries and the next cooling slot is at 10 a.m. Another facility can start at 7:30 for an extra BRL 180. How many kilograms must reach the fresh fruit stand instead of the pulp processor to cover that difference?
+A strawberry keeps breathing after picking. It consumes stored reserves and releases heat and carbon dioxide. The UC Davis fact sheet, updated in August 1996, reports 50 to 100 milliliters of CO₂ per kilogram per hour at 20 °C and 6 to 10 at 0 °C. Figure 1 links delays beyond one hour to a lower share of marketable fruit.
+A study by Nunes and colleagues published in June 1995 also reports lower quality after storage when cooling is delayed. Yet cold room air can cool long before the center of the berry does. The time on the receiving slip alone cannot tell us how much fruit the buyer will accept.
+
+## Each kilogram saved earns the spread
+In this simulation, the fresh buyer pays BRL 12/kg. A processor pays BRL 3/kg for berries that miss the visual grade but still meet safety and processing requirements. Both are net prices on the same date. The earlier slot costs an extra BRL 180 including transport. Other costs are equal. All prices are illustrative.
+If a downgraded kilogram still earns BRL 3, keeping it in the top grade adds BRL 9. Dividing BRL 180 by BRL 9 gives 20 kg, or 3.33% of the lot. At 20 kg the cooperative breaks even. Counting the full BRL 12 would suggest that 15 kg is enough. That calculation only works if the alternative earns zero and disposal costs nothing.
+Suppose the regular queue yields 540 kg for fresh sale and 60 kg for pulp. Revenue would be BRL 6,660. With earlier cooling, 564 kg for fresh sale and 36 kg for pulp would earn BRL 6,876. After the extra charge, the cooperative is ahead by BRL 36. The 24 kg shift is an assumption to test. Respiration rates alone cannot predict commercial losses.
+
+## Who picked the crates that went first?
+If the cooperative always sends its best berries first, the advantage could predate cooling. To investigate, randomly assign crates from the same harvest to the two queues, balance ripeness and variety, measure pulp temperature and have the same buyer grade the crates without knowing the route. Repeat on different days and record discarded fruit as well.
+If the average gain per 600 kg is 20 kg of fresh grade or less, holding prices, discards and costs as assumed, the case for a higher margin fails. A price benchmark that pools both grades could also rise simply because more berries reached the fresh market, even if neither price changed.
+Back at 7 a.m., the cooperative checks whether the processor has confirmed collection. Until acceptance, the cooperative bears the risk of deterioration and of losing the buyer for the lower grade. Without that outlet, it needs to redo the calculation before booking.
+In your region, which receiving criterion most often sends berries from fresh sale to processing, firmness, color or pressure damage?
