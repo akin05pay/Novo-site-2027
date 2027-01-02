@@ -1,0 +1,44 @@
+2027-01-02|guide|1
+https://www.fao.org/4/x0490e/x0490e0e.htm|FAO · Irrigation and Drainage Paper 56, chapter 8 (1998)
+https://extension.umn.edu/irrigation/irrigation-scheduling-checkbook-method|University of Minnesota Extension · Irrigation scheduling checkbook method (2026)
+[pt]
+chuva-estacao-irrigacao-feijao
+A estação marcou 20 mm. Dá para desligar o pivô do feijão?
+Em Cristalina, dois pluviômetros mudam a decisão sobre 40 hectares. A diferença entre a estação e o talhão equivale a 6 milhões de litros.
+
+## A chuva que caiu no lugar certo para o sensor
+Às seis da manhã de 2 de janeiro de 2027, imagine uma produtora em Cristalina, Goiás, com o dedo sobre o botão que cancela a irrigação de 40 hectares de feijão. A estação da estrada marcou 20 mm durante a noite. Na lavoura, um pluviômetro marcou 4 mm e o outro, 6 mm. Qual leitura deve entrar na conta?
+Os valores são simulados. Os três instrumentos podem estar certos ao mesmo tempo. Cada um recolhe a água que atravessa uma abertura de poucos centímetros. Para decidir se liga o pivô, a produtora precisa estimar quanta água falta na camada de solo alcançada pelas raízes.
+O capítulo 8 do manual 56 da FAO descreve esse balanço. A evaporação do solo e a transpiração das plantas aumentam o déficit. A parte da chuva que escorre pela superfície ou drena abaixo das raízes não fica disponível nessa camada. A Universidade de Minnesota, em guia revisado em 2026, orienta instalar pelo menos dois pluviômetros dentro do campo.
+
+## Seis milhões de litros de diferença
+Suponha que cada aparelho da lavoura represente uma metade de área igual. A média é 5 mm. Um milímetro sobre um metro quadrado corresponde a um litro. Nos 400 mil metros quadrados do talhão, trocar 5 por 20 mm acrescentaria 15 × 400 mil = 6 milhões de litros ao balanço no papel. O volume efetivamente infiltrado continua desconhecido.
+Para isolar o efeito do local de medição, suponha que toda a chuva medida fique na zona das raízes. O déficit inicial era de 24 mm. A perda por evaporação e transpiração até a próxima vistoria é estimada em 4 mm. Sem irrigação ou outras entradas, a estação sugere um déficit de 24 + 4 − 20 = 8 mm. Os aparelhos do campo indicam 24 + 4 − 5 = 23 mm.
+Nesta simulação, a fazenda programa uma aplicação quando o déficit projetado chega a 20 mm. Com a estação, cancela. Com os aparelhos locais, mantém. Os 20 mm são uma regra fictícia de manejo. Os 15 mm de diferença entre as leituras tampouco definem quanto aplicar.
+
+## Vale pagar pela medição local?
+Uma estação bem mantida pode superar dois coletores mal instalados. Se ambos estiverem protegidos do vento por uma fileira de árvores ou com a abertura obstruída, a média pode repetir o mesmo erro. E melhorar a estimativa em dias nos quais a decisão seria igual pode não pagar o custo das visitas.
+Para testar o valor da informação, registre antes de cada decisão o déficit previsto pelos dois métodos. Antes de irrigar, compare as previsões para aquele horário com medições independentes de umidade em vários pontos e profundidades, convertidas em milímetros de déficit. Se os aparelhos locais não reduzirem os erros de decisão perto do limite ao longo da safra, perde força a justificativa para mantê-los só para esse fim.
+Para um índice de chuva, a distância entre o evento medido e a perda na fazenda cria risco de base. Um contrato hipotético que pagasse apenas abaixo de 10 mm na estação da estrada naquela noite pagaria zero. Mesmo que o registro fosse transmitido sem erro por um oráculo, o sistema que entrega o dado ao contrato, a produtora ainda arcaria com a energia de uma irrigação extra e com eventual perda por falta de água.
+Em Cristalina, ela mantém o horário reservado e confere a umidade do solo antes de acionar o pivô. Se os registros divergirem de novo, qual medição de campo você usaria para conferir a decisão no seu tipo de solo?
+
+[en]
+rain-gauge-bean-irrigation
+The station recorded 20 mm. Can the bean grower turn off the pivot?
+Two rain gauges change an irrigation decision on 40 hectares in Cristalina. The gap between the station and the field amounts to six million liters.
+
+## A shower right over the sensor
+Imagine a grower in Cristalina, Goiás, Brazil, at 6 a.m. on January 2, 2027. Her finger hovers over the button that cancels irrigation on 40 hectares of beans. The roadside weather station recorded 20 mm overnight. One gauge in the field caught 4 mm and the other caught 6 mm. Which reading belongs in her calculation?
+The readings are simulated. All three instruments could be right. Each catches water passing through an opening just a few centimeters across. To decide whether to run the pivot, the grower needs to estimate how much water is missing from the soil within reach of the roots.
+Chapter 8 of FAO Paper 56 describes this balance. Soil evaporation and plant transpiration increase the deficit. Water that runs off the surface or drains below the roots is unavailable to the crop. In guidance reviewed in 2026, the University of Minnesota recommends placing at least two rain gauges inside the field.
+
+## A gap of six million liters
+Suppose each field gauge represents one half of the area. The average is 5 mm. One millimeter over one square meter equals one liter. Across 400,000 square meters, using 20 mm instead of 5 mm would credit the field with an extra 15 × 400,000 = 6 million liters on paper. How much actually infiltrated remains unknown.
+To isolate the effect of measurement location, assume all recorded rain stays in the root zone. The starting deficit was 24 mm. Evaporation and transpiration are expected to remove another 4 mm by the next inspection. Without irrigation or other inputs, the station implies a deficit of 24 + 4 − 20 = 8 mm. The field gauges suggest 24 + 4 − 5 = 23 mm.
+In this simulation, the farm schedules irrigation when the projected deficit reaches 20 mm. The station reading leads to cancellation. The field readings keep the pivot on schedule. The 20 mm threshold is an illustrative farm rule. The 15 mm gap between readings does not establish how much water to apply.
+
+## Are local readings worth the expense?
+A well-maintained station could outperform two poorly placed collectors. If a row of trees shelters both gauges or debris blocks their openings, averaging can repeat the same error. Better estimates on days when the decision stays the same may never cover the cost of field visits.
+To test the value of the information, record both deficit forecasts before each decision. Before watering, compare the forecasts for that hour with independent soil moisture readings at several locations and depths, converted to millimeters of deficit. If the field gauges fail to reduce decision errors near the threshold over a season, the case for keeping them solely for that purpose weakens.
+For a rainfall index, a mismatch between the measured event and farm losses creates basis risk. A hypothetical contract paying only for rainfall below 10 mm at the roadside station that night would pay zero. Even if an oracle, the system feeding data to the contract, transmitted the reading perfectly, the grower would still bear the energy cost of extra irrigation and any crop loss from water stress.
+Back in Cristalina, she keeps the time slot and checks soil moisture before starting the pivot. If the readings diverged again, which field measurement would you trust to check the decision in your soil type?
